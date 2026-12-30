@@ -76,7 +76,7 @@
 
   <main class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 py-5 space-y-6">
     <section class="bg-amber-50 border border-amber-200 rounded-2xl p-4 shadow-sm space-y-2">
-      <h2 class="text-sm font-bold text-amber-900">Antisipasi macet & rekayasa lalu lintas selama libur Tahun Baru</h2>
+      <h2 class="text-sm font-bold text-amber-900">Antisipasi macet &amp; rekayasa lalu lintas selama libur Tahun Baru</h2>
       <ul class="text-xs text-amber-900/90 space-y-1 list-disc pl-4 text-justify">
         <li><strong>Batu 31 Des:</strong> skema resmi belum ada (biasanya diumumkan Satlantas/Dishub Batu beberapa hari sebelumnya; cek 29–31 Des). Lazimnya contraflow/satu arah; titik rawan Simpang Arhanud, Simpang PATIH, dan akses Batu dari Malang.</li>
         <li><strong>31 Des:</strong> belanja BBQ di Super Indo Tlogomas, masuk Batu sebelum malam, lalu tetap di vila. Tol malam 30–31 Des bisa padat (Japek, Cipali, Kalikangkung); jadwal Subuh dan Salatiga bisa mundur 1–2 jam.</li>
@@ -217,11 +217,7 @@
     </div>
   </div>
 
-  <script>// =========================================
-// DATA ITINERARY
-// Field: id, day, option ('all'), time, category, title,
-//        driveTime, activityTime, note, warning, mapQuery | mapUrl, locked
-// =========================================
+  <script>
 const G_SOTO_REKSA = 'https://maps.app.goo.gl/6j9QBLwATW2JpUZF6';
 const MAPS = {
   nayyara: 'https://maps.app.goo.gl/d5Q1yd5g4fDeRR8HA',
@@ -238,8 +234,6 @@ const DAY_META = [
   { id: '5-jan', tab: '5 Jan', title: 'Selasa, 5 Januari 2027', subtitle: 'Lanjutan perjalanan pulang: Subuh di rest area → tiba di Bintaro', totalDrive: '~3–3,5 jam (perkiraan, jam sibuk pagi)', totalActive: '~1 jam istirahat' },
 ];
 
-// it(id, day, option, time, category, title, driveTime, activityTime, note, warning, map, extra)
-// map: string query atau URL (diawali http)
 function it(id, day, option, time, category, title, driveTime, activityTime, note, warning, map, extra) {
   const o = { id, day, option, time, category, title, driveTime: driveTime || '', activityTime: activityTime || '',
     note: note || '', warning: warning || '', mapQuery: '', mapUrl: '' };
@@ -248,7 +242,6 @@ function it(id, day, option, time, category, title, driveTime, activityTime, not
 }
 
 const BASE_ITEMS = [
-  // ---------- 30 Des ----------
   it('30-0', '30-des', 'all', '20.00 – 21.00 WIB', 'Berangkat',
     'Kumpul di Kosan Niken (Kost W99, Bintaro Sektor 7)',
     '', '±60 menit: kumpul, muat barang, cek mobil',
@@ -259,8 +252,6 @@ const BASE_ITEMS = [
     '~3 jam (bisa 4–5 jam bila padat)', 'Isi BBM & toilet bila perlu',
     'Malam tahun baru/libur panjang: siapkan cadangan waktu 1–2 jam untuk kemacetan (Japek, Cikampek, Cipali, gerbang tol). Rabu malam libur Nataru biasanya ramai; isi BBM dan e-toll sebelum berangkat supaya tidak antre di gerbang.',
     '', 'Kost W99 Tegal Rotan Bintaro Sektor 7'),
-
-  // ---------- 31 Des (setelah tengah malam) ----------
   it('31-a', '31-des', 'all', '00.00 – 04.00 WIB', 'Berangkat',
     'Lewat tengah malam (sudah 31 Des) — lanjut Tol Trans-Jawa',
     '~4 jam (bisa lebih lama bila padat)', 'Bergantian istirahat di kursi penumpang',
@@ -305,8 +296,6 @@ const BASE_ITEMS = [
     '', '±5 jam santai sampai hitung mundur',
     'Malam tahun baru di vila. Istirahat yang cukup untuk perjalanan besok.',
     '', MAPS.nayyara),
-
-  // ---------- 1 Jan 2027 (LOCKED) ----------
   it('1-1', '1-jan', 'all', '06.00 – 08.30 WIB', 'Wisata',
     'Trekking pagi: Air Terjun Coban Talun + Puncak Kaliandra (mulai jam 06.00)',
     '~25–30 menit dari Nayyara Villa (berangkat ±05.30)', '±2,5 jam trekking & foto (harus tepat waktu agar sempat Jumatan)',
@@ -324,7 +313,6 @@ const BASE_ITEMS = [
     '~1 menit (350 m) dari Mak Cem; jalan kaki ±5 menit', '±60–75 menit (wudhu, khutbah, sholat)',
     "Waktu Dzuhur di Malang ±11.40 WIB; usahakan tiba di masjid sebelum ±11.30. Hanya 350 m dari Mak Cem, jadi mobil bisa diparkir dekat Mak Cem dan yang Jumatan jalan kaki. Kawasan Embong Arab padat dan jalannya sempit, jadi saat libur tahun baru parkir sulit dan jemaah bisa penuh. Rencana: yang Jumatan diturunkan di masjid (atau jalan kaki dari Mak Cem), sementara yang perempuan membawa mobil dan menunggu di tempat teduh terdekat (kafe atau tempat parkir yang aman; cek di Maps), lalu menjemput setelah selesai. Atur titik jemput lewat grup.",
     '', 'Masjid Al-Huda Embong Arab Malang'),
-
   it('1-3', '1-jan', 'all', '13.15 – 14.30 WIB', 'Kopi',
     'Ngopi: Toko Kopi Jaya Ijen / Klodjen Djaja 1956 / Kopi Abah',
     '~15 menit', '60–75 menit',
@@ -339,7 +327,6 @@ const BASE_ITEMS = [
   it('1-6', '1-jan', 'all', '18.15 – 19.30 WIB', 'Makan Malam',
     'Ayam Goreng Pemuda Semeru',
     '~15 menit', '60–75 menit', 'Pulang ke Nayyara Villa ±19.45; siapkan 1–1,5 jam jika macet (tiba ±21.15–21.45). Besok sarapan di vila ±06.15 lalu check-out jam 07.00, jadi tidur lebih awal.', '', 'Ayam Goreng Pemuda Semeru Malang'),
-  // ---------- 2 Jan ----------
   it('2-b', '2-jan', 'all', '06.15 – 07.00 WIB', 'Sarapan',
     'Sarapan di Nayyara Villa',
     '', '±45 menit (santai, di vila)',
@@ -372,7 +359,6 @@ const BASE_ITEMS = [
     'Kawasan Wisata Malioboro',
     '~20–30 menit (padat malam libur)', '±1 jam jalan santai',
     'Opsional; sebaiknya dilewati jika lelah setelah seharian menyetir. Hou Ji Tea bisa dipesan online dan diantar ke Amore Homestay.', '', 'Kawasan Wisata Malioboro Yogyakarta'),
-  // ---------- 3 Jan ----------
   it('3-o2-1', '3-jan', 'all', '08.00 – 09.00 WIB', 'Sarapan',
     'Kedai Makan Mbak Pesta', '~15 menit', '60 menit',
     'Berangkat dari sini tepat waktu karena Minggu libur: jalan ke utara (Kaliurang) cepat padat setelah ±09.30.', 'Senin tutup', 'Kedai Makan Mbak Pesta Yogyakarta'),
@@ -391,8 +377,6 @@ const BASE_ITEMS = [
     'Oleh-oleh: Dmolis Chocolate, bakpia biasa/kukus (paling direkomendasikan), Tasuba Istimewa, Ayam Goreng Bu Tini. Cek jam ibadah GRII agar tidak terlambat.', '', 'GRII Yogyakarta'),
   it('3-o2-6', '3-jan', 'all', '19.45 – 21.00 WIB', 'Makan Malam',
     'Makan malam (opsional): Ayam Goreng Bu Tini', '~15–20 menit', '60–75 menit', 'Opsional: bisa jadi masing-masing punya acara sendiri, jadi tidak makan malam bersama.', '', 'Ayam Goreng Bu Tini Yogyakarta'),
-
-  // ---------- 4 Jan ----------
   it('4-o2-1', '4-jan', 'all', '07.00 – 08.00 WIB', 'Sarapan',
     'Pasar Tradisional Ngasem (sarapan: pilih salah satu jajanan/warung)', '~15 menit dari Amore Homestay (berangkat ±06.45)', '60 menit',
     'Setelah sarapan lanjut belanja oleh-oleh. Barang belum perlu dibawa keluar dari homestay sebelum check-out.', '', 'Pasar Ngasem Yogyakarta'),
@@ -440,7 +424,6 @@ const BASE_ITEMS = [
     'Tol Jakarta–Cikampek dan tol dalam kota (JORR/Bintaro) biasanya mulai padat ±06.00–09.00 pada hari kerja (Selasa, 5 Jan). Usahakan melewati Cikampek sebelum ±06.00; jika terlambat, siapkan tambahan 30–60 menit. Ini masih perkiraan; sesuaikan dengan kondisi sebenarnya.', '', 'Kost W99 Tegal Rotan Bintaro Sektor 7')
 ];
 
-// Link Google Maps dari spreadsheet (label, url). Satu item bisa punya beberapa link.
 const G = 'https://maps.app.goo.gl/';
 const LINKS = {
   '31-3': [['Cak UUT Suhat', G + 'E1eLvwqS3ajUCgaL9']],
@@ -489,9 +472,7 @@ const CATEGORY_STYLES = {
   'Penginapan': 'bg-lime-100 text-lime-800 border-lime-200',
 };
 </script>
-  <script>// =========================================
-// STORAGE (aman terhadap storage diblokir / data korup)
-// =========================================
+  <script>
 const STORAGE_KEYS = {
   checked: 'rt_2026_checked_ids',
   custom: 'rt_2026_custom_items',
@@ -502,9 +483,7 @@ const DAY_IDS = DAY_META.map(d => d.id);
 const CATEGORIES = Object.keys(CATEGORY_STYLES);
 let storageWarned = false;
 
-function safeGet(key) {
-  try { return localStorage.getItem(key); } catch (e) { return null; }
-}
+function safeGet(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
 function safeSet(key, val) {
   try { localStorage.setItem(key, val); return true; }
   catch (e) {
@@ -512,17 +491,12 @@ function safeSet(key, val) {
     return false;
   }
 }
-function safeParse(raw, fallback) {
-  if (raw == null) return fallback;
-  try { return JSON.parse(raw); } catch (e) { return fallback; }
-}
+function safeParse(raw, fallback) { if (raw == null) return fallback; try { return JSON.parse(raw); } catch (e) { return fallback; } }
 const str = (v, max) => (typeof v === 'string' ? v.slice(0, max) : '');
 
-// Nama kategori lama (sebelum bahasa dirapikan) tetap dikenali pada data yang sudah tersimpan/diimpor.
 const LEGACY_CATS = { 'Coffee': 'Kopi', 'Snack': 'Camilan', 'Strolling': 'Jalan Santai', 'Mlipir': 'Mampir', 'Ibadah/Gereja': 'Ibadah' };
 const normCat = c => LEGACY_CATS[c] || c;
 
-// ---- Edit agenda (field boleh diubah, data asli tetap utuh di kode) ----
 function sanitizeLinks(list) {
   if (!Array.isArray(list)) return [];
   return list.slice(0, 6).map(l => {
@@ -530,7 +504,6 @@ function sanitizeLinks(list) {
     return { label: str(l.label, 40).trim() || 'Open Maps', url: l.url };
   }).filter(Boolean);
 }
-// Hanya kunci yang ada pada input yang dipertahankan; kunci tak dikenal dibuang.
 function sanitizeEdit(x) {
   if (!x || typeof x !== 'object') return null;
   const o = {};
@@ -560,7 +533,6 @@ function sanitizeEditsStore(obj) {
   Object.entries(obj.days || {}).forEach(([id, v]) => { if (DAY_IDS.includes(id)) { const e = sanitizeDayEdit(v); if (e) out.days[id] = e; } });
   return out;
 }
-
 function sanitizeCustom(list) {
   if (!Array.isArray(list)) return [];
   const seen = new Set();
@@ -579,9 +551,7 @@ function sanitizeCustom(list) {
     mapUrl: '',
   })).filter(x => /^custom-[\w-]+$/.test(x.id) && x.day && x.title && !seen.has(x.id) && seen.add(x.id));
 }
-function sanitizeChecked(list) {
-  return Array.isArray(list) ? list.filter(i => typeof i === 'string' && i.length <= 40) : [];
-}
+function sanitizeChecked(list) { return Array.isArray(list) ? list.filter(i => typeof i === 'string' && i.length <= 40) : []; }
 function sanitizeNotes(obj) {
   const out = {};
   if (obj && typeof obj === 'object' && !Array.isArray(obj)) {
@@ -602,13 +572,9 @@ function saveState() {
   safeSet(STORAGE_KEYS.checked, JSON.stringify([...state.checkedIds]));
   safeSet(STORAGE_KEYS.custom, JSON.stringify(state.customItems));
   safeSet(STORAGE_KEYS.notes, JSON.stringify(state.dayNotes));
-  // Saat tersambung ke data bersama, perubahan agenda disimpan di sana (lihat saveEdit).
   if (!(typeof exp !== 'undefined' && exp.db)) safeSet(STORAGE_KEYS.edits, JSON.stringify(state.edits));
 }
 
-// =========================================
-// HELPERS
-// =========================================
 const $ = id => document.getElementById(id);
 let toastTimer = null;
 function showToast(msg) {
@@ -630,30 +596,22 @@ function applyEdit(item) {
   o.edited = true;
   return o;
 }
-function getActiveItems() {
-  return [...BASE_ITEMS.map(applyEdit), ...state.customItems];
-}
+function getActiveItems() { return [...BASE_ITEMS.map(applyEdit), ...state.customItems]; }
 const dayView = day => Object.assign({}, day, state.edits.days[day.id] || {});
 function mapLink(item) {
   if (item.mapUrl) return item.mapUrl;
   if (item.mapQuery) return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(item.mapQuery);
   return '';
 }
-function dotClass(item, checked) {
-  return checked ? 'bg-emerald-500' : 'bg-sage-500';
-}
+function dotClass(item, checked) { return checked ? 'bg-emerald-500' : 'bg-sage-500'; }
 const DOT_CLASSES = ['bg-emerald-500', 'bg-sunset-500', 'bg-sage-500'];
 
-// =========================================
-// RENDER
-// =========================================
 function renderTabs() {
   const tabs = [{ id: 'all', label: 'All' }, ...DAY_META.map(d => ({ id: d.id, label: d.tab }))];
   $('day-tabs').innerHTML = tabs.map(t => `
     <button type="button" data-tab="${t.id}" class="shrink-0 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition ${
       state.activeTab === t.id ? 'bg-sage-700 text-white shadow-sm' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}">${t.label}</button>`).join('');
 }
-
 function updateProgress() {
   const items = getActiveItems();
   const done = items.filter(i => state.checkedIds.has(i.id)).length;
@@ -661,13 +619,11 @@ function updateProgress() {
   $('progress-label').textContent = `${done} / ${items.length} (${pct}%)`;
   $('progress-bar').style.width = pct + '%';
 }
-
 function dayStats(dayId) {
   const items = getActiveItems().filter(i => i.day === dayId);
   const done = items.filter(i => state.checkedIds.has(i.id)).length;
   return { total: items.length, done, pct: items.length ? Math.round(done / items.length * 100) : 0 };
 }
-
 function renderItem(item) {
   const checked = state.checkedIds.has(item.id);
   const badge = CATEGORY_STYLES[item.category] || 'bg-slate-100 text-slate-700 border-slate-200';
@@ -705,7 +661,6 @@ function renderItem(item) {
     </div>
   </div>`;
 }
-
 function renderItinerary() {
   const days = state.activeTab === 'all' ? DAY_META : DAY_META.filter(d => d.id === state.activeTab);
   const active = getActiveItems();
@@ -746,14 +701,7 @@ function renderItinerary() {
   }).join('');
   if (typeof refreshExpenseUI === 'function') refreshExpenseUI();
 }
-
-function renderAll() {
-  renderTabs();
-  renderItinerary();
-  updateProgress();
-}
-
-// Update tanpa render ulang (fokus & scroll tetap)
+function renderAll() { renderTabs(); renderItinerary(); updateProgress(); }
 function applyCheckUI(id) {
   const item = getActiveItems().find(i => i.id === id);
   if (!item) return;
@@ -770,27 +718,16 @@ function applyCheckUI(id) {
   if (bar) bar.style.width = s.pct + '%';
   updateProgress();
 }
-
-// =========================================
-// ACTIONS
-// =========================================
-function setActiveTab(id) {
-  state.activeTab = id;
-  renderAll();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-}
+function setActiveTab(id) { state.activeTab = id; renderAll(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
 function toggleCheck(id) {
   if (state.checkedIds.has(id)) state.checkedIds.delete(id); else state.checkedIds.add(id);
-  saveState();
-  applyCheckUI(id);
+  saveState(); applyCheckUI(id);
 }
 function openModal(id) { const m = $(id); m.classList.remove('hidden'); m.classList.add('flex'); }
 function closeModal(id) { const m = $(id); m.classList.add('hidden'); m.classList.remove('flex'); }
-
 function openAddModal() {
   if (state.activeTab !== 'all') $('add-day').value = state.activeTab;
-  openModal('add-modal');
-  $('add-title').focus();
+  openModal('add-modal'); $('add-title').focus();
 }
 function handleAddAgenda(e) {
   e.preventDefault();
@@ -804,72 +741,37 @@ function handleAddAgenda(e) {
   };
   const [clean] = sanitizeCustom([raw]);
   if (!clean) { showToast('Data agenda tidak valid'); return; }
-  state.customItems.push(clean);
-  saveState();
-  $('add-form').reset();
-  closeModal('add-modal');
-  renderAll();
-  showToast('Agenda baru ditambahkan');
+  state.customItems.push(clean); saveState(); $('add-form').reset(); closeModal('add-modal'); renderAll(); showToast('Agenda baru ditambahkan');
 }
 function deleteCustomItem(id) {
   state.customItems = state.customItems.filter(i => i.id !== id);
-  state.checkedIds.delete(id);
-  saveState();
-  renderAll();
-  showToast('Agenda dihapus');
+  state.checkedIds.delete(id); saveState(); renderAll(); showToast('Agenda dihapus');
 }
-
-// ---- Ekspor / Impor ----
 function buildBackup() {
-  return JSON.stringify({
-    app: 'roadtrip-2026', version: 1,
-    checked: [...state.checkedIds],
-    custom: state.customItems,
-    notes: state.dayNotes,
-    edits: state.edits,
-  }, null, 1);
+  return JSON.stringify({ app: 'roadtrip-2026', version: 1, checked: [...state.checkedIds], custom: state.customItems, notes: state.dayNotes, edits: state.edits }, null, 1);
 }
 function setBackupMsg(msg, ok) {
   const el = $('backup-msg');
   el.textContent = msg;
   el.className = 'text-xs font-semibold min-h-[1rem] ' + (ok ? 'text-emerald-700' : 'text-rose-600');
 }
-function openBackupModal() {
-  $('backup-text').value = buildBackup();
-  setBackupMsg('', true);
-  openModal('backup-modal');
-}
+function openBackupModal() { $('backup-text').value = buildBackup(); setBackupMsg('', true); openModal('backup-modal'); }
 async function copyBackup() {
-  const ta = $('backup-text');
-  ta.value = buildBackup();
-  try {
-    await navigator.clipboard.writeText(ta.value);
-    setBackupMsg('Tersalin.', true);
-  } catch (e) {
-    ta.focus(); ta.select();
-    setBackupMsg('Salin otomatis diblokir. Teks sudah terpilih, salin manual (Ctrl/Cmd+C).', false);
-  }
+  const ta = $('backup-text'); ta.value = buildBackup();
+  try { await navigator.clipboard.writeText(ta.value); setBackupMsg('Tersalin.', true); }
+  catch (e) { ta.focus(); ta.select(); setBackupMsg('Salin otomatis diblokir. Teks sudah terpilih, salin manual (Ctrl/Cmd+C).', false); }
 }
 function importBackup() {
   let data;
   try { data = JSON.parse($('backup-text').value); }
   catch (e) { setBackupMsg('Format tidak valid: bukan JSON.', false); return; }
-  if (!data || typeof data !== 'object' || data.app !== 'roadtrip-2026') {
-    setBackupMsg('Bukan data cadangan itinerary ini.', false); return;
-  }
+  if (!data || typeof data !== 'object' || data.app !== 'roadtrip-2026') { setBackupMsg('Bukan data cadangan itinerary ini.', false); return; }
   state.checkedIds = new Set(sanitizeChecked(data.checked));
   state.customItems = sanitizeCustom(data.custom);
   state.dayNotes = sanitizeNotes(data.notes);
   if (data.edits) { state.edits = sanitizeEditsStore(data.edits); if (typeof pushAllEdits === 'function') pushAllEdits(); }
-  saveState();
-  renderAll();
-  closeModal('backup-modal');
-  showToast('Data berhasil diimpor');
+  saveState(); renderAll(); closeModal('backup-modal'); showToast('Data berhasil diimpor');
 }
-
-// =========================================
-// INIT & EVENTS
-// =========================================
 function init() {
   $('add-day').innerHTML = DAY_META.map(d => `<option value="${d.id}">${d.title}</option>`).join('');
   $('add-category').innerHTML = CATEGORIES.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join('');
@@ -877,29 +779,20 @@ function init() {
   $('lnk-nayyara').href = MAPS.nayyara;
   $('lnk-amore').href = MAPS.amore;
 
-  $('day-tabs').addEventListener('click', e => {
-    const b = e.target.closest('[data-tab]'); if (b) setActiveTab(b.dataset.tab);
-  });
+  $('day-tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (b) setActiveTab(b.dataset.tab); });
   const container = $('itinerary-container');
-  container.addEventListener('change', e => {
-    const c = e.target.closest('[data-check]'); if (c) toggleCheck(c.dataset.check);
-  });
+  container.addEventListener('change', e => { const c = e.target.closest('[data-check]'); if (c) toggleCheck(c.dataset.check); });
   container.addEventListener('click', e => {
     const d = e.target.closest('[data-del]'); if (d) { deleteCustomItem(d.dataset.del); return; }
     const ed = e.target.closest('[data-edit]'); if (ed && typeof openEdit === 'function') { openEdit('item', ed.dataset.edit); return; }
     const dd = e.target.closest('[data-edit-day]'); if (dd && typeof openEdit === 'function') openEdit('day', dd.dataset.editDay);
   });
-  container.addEventListener('input', e => {
-    const n = e.target.closest('[data-note]');
-    if (n) { state.dayNotes[n.dataset.note] = n.value; saveState(); }
-  });
+  container.addEventListener('input', e => { const n = e.target.closest('[data-note]'); if (n) { state.dayNotes[n.dataset.note] = n.value; saveState(); } });
 
   $('btn-add').addEventListener('click', openAddModal);
   if ($('btn-backup')) $('btn-backup').addEventListener('click', openBackupModal);
   $('btn-reset').addEventListener('click', () => openModal('reset-modal'));
-  $('btn-confirm-reset').addEventListener('click', () => {
-    state.checkedIds.clear(); saveState(); closeModal('reset-modal'); renderAll(); showToast('Semua centang direset');
-  });
+  $('btn-confirm-reset').addEventListener('click', () => { state.checkedIds.clear(); saveState(); closeModal('reset-modal'); renderAll(); showToast('Semua centang direset'); });
   $('add-form').addEventListener('submit', handleAddAgenda);
   $('btn-copy').addEventListener('click', copyBackup);
   $('btn-import').addEventListener('click', importBackup);
@@ -911,12 +804,7 @@ function init() {
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 </script>
-  <script>// =========================================
-// PENGELUARAN & SPLIT BILL
-// Data bersama lewat capability `db` (koleksi "expenses"), foto bon lewat `assets`,
-// kirim ke Google Sheets lewat connector `mcp` ("Google Sheets").
-// Tanpa capability tsb (mis. dibuka lokal) otomatis memakai mode lokal (localStorage).
-// =========================================
+  <script>
 const GAS_URL = 'https://script.google.com/macros/s/AKfycbzahTqlCDawRUz06b_VNdCyXnmghvYP88KyqNtzrER_28dgWI8qiwUo77YXcs6q5LgXow/exec';
 async function gasCall(action, payload) {
   const res = await fetch(GAS_URL, {
@@ -931,7 +819,6 @@ async function gasCall(action, payload) {
 
 const PEOPLE = ['Niken', 'Grivia', 'Adi', 'Windy', 'Alwan', 'Bona'];
 const EXP_CATS = ['Bensin', 'Tol', 'Parkir', 'Wisata', 'Makan', 'Minum', 'Lainnya'];
-// Kategori yang pesertanya bisa dipilih per pengeluaran. Selain ini selalu dibagi rata ke semua.
 const SELECTIVE_CATS = ['Makan', 'Minum', 'Parkir'];
 const EXP_CAT_STYLE = {
   'Bensin': 'bg-amber-100 text-amber-800 border-amber-200',
@@ -951,7 +838,7 @@ const MAX_AMOUNT = 1000000000;
 const exp = {
   list: [], pay: [],
   db: null, assets: null, mcp: null,
-  status: 'connecting', // connecting | shared | local | error
+  status: 'connecting',
   cfg: { spreadsheetId: '', tab: 'Pengeluaran' },
   confirmDel: null, confirmTimer: null,
   busy: false,
@@ -960,7 +847,6 @@ const exp = {
 const rupiah = n => 'Rp ' + Math.round(Number(n) || 0).toLocaleString('id-ID');
 const dayLabel = id => (DAY_META.find(d => d.id === id) || { tab: id }).tab;
 
-// ---------- validasi (data bersama dianggap tidak tepercaya) ----------
 function sanitizeExpense(id, d) {
   if (!d || typeof d !== 'object') return null;
   const amount = Number(d.amount);
@@ -973,18 +859,16 @@ function sanitizeExpense(id, d) {
     desc: typeof d.desc === 'string' ? d.desc.slice(0, 120) : '',
     amount: Math.round(amount),
     payer: PEOPLE.includes(d.payer) ? d.payer : '',
-    receiptId: typeof d.receiptId === 'string' && /^[\w.-]{1,120}$/.test(d.receiptId) ? d.receiptId : '',
+    receiptId: typeof d.receiptId === 'string' && (/^[\w.-]{1,120}$/.test(d.receiptId) || /^https:\/\/drive\.google\.com\//.test(d.receiptId)) ? d.receiptId : '',
     createdAt: Number.isFinite(Number(d.createdAt)) ? Number(d.createdAt) : 0,
     synced: d.synced === true,
     settled: d.settled && typeof d.settled === 'object' && !Array.isArray(d.settled) ? Object.fromEntries(PEOPLE.filter(n => d.settled[n] === true).map(n => [n, true])) : {},
-    split: (SELECTIVE_CATS.includes(d.category) && Array.isArray(d.split))
-      ? [...new Set(d.split.filter(n => PEOPLE.includes(n)))] : [],
+    split: (SELECTIVE_CATS.includes(d.category) && Array.isArray(d.split)) ? [...new Set(d.split.filter(n => PEOPLE.includes(n)))] : [],
     shares: sanitizeShares(d.shares, Math.round(amount)),
     items: sanitizeItems(d.items),
     fees: d.fees && typeof d.fees === 'object' ? { tax: Math.max(0, Math.round(Number(d.fees.tax)) || 0), service: Math.max(0, Math.round(Number(d.fees.service)) || 0), discount: Math.max(0, Math.round(Number(d.fees.discount)) || 0) } : null,
   };
 }
-// Pembayaran manual: from membayar amount ke to (memotong tagihan from ke to).
 function sanitizePayment(id, d) {
   if (!d || typeof d !== 'object') return null;
   const amount = Math.round(Number(d.amount));
@@ -1023,7 +907,6 @@ async function deletePayment(id) {
   } catch (err) { showToast('Gagal menghapus (perlu akses Contributor/Editor)'); }
   refreshExpenseUI();
 }
-// Porsi per orang hasil scan bon. Hanya dipakai bila jumlahnya cocok dengan total.
 function sanitizeShares(sh, amount) {
   if (!sh || typeof sh !== 'object' || Array.isArray(sh)) return null;
   const out = {}; let sum = 0;
@@ -1047,10 +930,12 @@ const allEqual = sh => { const v = Object.values(sh); return v.length === PEOPLE
 const splitLabel = e => e.shares
   ? (allEqual(e.shares) ? 'Semua (rata)' : Object.entries(e.shares).map(([n, v]) => `${n} ${rupiah(v)}`).join(', '))
   : (e.split && e.split.length && e.split.length < PEOPLE.length ? e.split.join(', ') : 'Semua');
-const hasCustomSplit = e => !!e.shares || SELECTIVE_CATS.includes(e.category);
-const receiptUrl = e => (e.receiptId ? '/_blob/' + encodeURIComponent(e.receiptId) : '');
+const receiptUrl = e => {
+  if (!e.receiptId) return '';
+  if (/^https?:\/\//.test(e.receiptId)) return e.receiptId;
+  return '/_blob/' + encodeURIComponent(e.receiptId);
+};
 
-// ---------- penyimpanan lokal (fallback) ----------
 function loadLocalExpenses() {
   try {
     const raw = JSON.parse(localStorage.getItem(EXP_LOCAL_KEY) || '[]');
@@ -1065,14 +950,12 @@ function loadSheetCfg() {
     const c = JSON.parse(localStorage.getItem(SHEET_CFG_KEY) || '{}');
     if (typeof c.spreadsheetId === 'string' && /^[\w-]{10,100}$/.test(c.spreadsheetId)) exp.cfg.spreadsheetId = c.spreadsheetId;
     if (typeof c.tab === 'string' && c.tab.trim()) exp.cfg.tab = c.tab.trim().slice(0, 60);
-  } catch (e) { /* abaikan */ }
+  } catch (e) {}
 }
 
-// ---------- UI: panel per hari ----------
 function inputCls() { return 'w-full rounded-xl border border-slate-300 bg-white px-2.5 py-2 text-xs focus:ring-2 focus:ring-sage-500 outline-none'; }
 
 function expensePanelHtml(day) {
-  const opt = (arr) => arr.map(v => `<option value="${escapeHtml(v)}">${escapeHtml(v)}</option>`).join('');
   return `
   <div class="pl-5 sm:pl-6 no-print" data-exp-panel="${day.id}">
     <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-3 space-y-2.5">
@@ -1091,9 +974,6 @@ function expensePanelHtml(day) {
   </div>`;
 }
 
-// Bagian orang yang sudah dilunasi ke pembayar bon (tidak termasuk si pembayar sendiri).
-// Pembayaran manual dialokasikan ke bon yang belum ditandai lunas, dari yang terlama. Bon yang tertutup penuh dianggap lunas,
-// bon yang hanya tertutup sebagian tidak (sisanya tetap tampil di Split Bill).
 function computeCover() {
   const map = new Map();
   const pool = {};
@@ -1120,7 +1000,6 @@ function settleHtml(e) {
   if (!e.payer) return '';
   const others = settledShares(e);
   if (!others.length) return '';
-  // Pembayar bon otomatis tercentang (dia yang menalangi, bagiannya otomatis lunas).
   const sh = personShares(e);
   const list = sh[e.payer] > 0 ? [{ n: e.payer, v: sh[e.payer], done: true, self: true }, ...others] : others;
   const doneN = list.filter(x => x.done).length;
@@ -1169,7 +1048,10 @@ function expenseRowHtml(e) {
       <p class="text-[11px] text-slate-500">Dibayar oleh <strong class="text-slate-700">${escapeHtml(e.payer || '—')}</strong></p>
       ${settleHtml(e)}
     </div>
-    <button type="button" data-exp-del="${escapeHtml(e.id)}" class="shrink-0 text-[11px] font-semibold ${confirming ? 'text-white bg-rose-600' : 'text-rose-600 hover:bg-rose-50'} px-2 py-1 rounded-lg transition">${confirming ? 'Sure?' : 'Delete'}</button>
+    <div class="flex flex-col sm:flex-row gap-1 shrink-0">
+      <button type="button" data-exp-edit="${escapeHtml(e.id)}" class="text-[11px] font-semibold text-sage-700 hover:bg-sage-50 border border-sage-200 px-2 py-1 rounded-lg transition">Edit</button>
+      <button type="button" data-exp-del="${escapeHtml(e.id)}" class="text-[11px] font-semibold ${confirming ? 'text-white bg-rose-600' : 'text-rose-600 hover:bg-rose-50'} px-2 py-1 rounded-lg transition">${confirming ? 'Sure?' : 'Delete'}</button>
+    </div>
   </div>`;
 }
 
@@ -1201,7 +1083,6 @@ function refreshExpenseUI() {
   if (!$('split-modal').classList.contains('hidden')) renderSplit();
 }
 
-// ---------- bon: kompres lalu upload ----------
 async function compressImage(file) {
   try {
     const bmp = await createImageBitmap(file);
@@ -1211,12 +1092,11 @@ async function compressImage(file) {
     c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
     const blob = await new Promise(r => c.toBlob(r, 'image/jpeg', 0.8));
     if (blob) return blob;
-  } catch (e) { /* pakai file asli */ }
+  } catch (e) {}
   if (/^image\/(jpeg|png|webp|gif)$/.test(file.type)) return file;
   throw new Error('Format foto tidak didukung. Gunakan JPG/PNG.');
 }
 
-// ---------- hapus ----------
 async function deleteExpense(id) {
   if (exp.confirmDel !== id) {
     exp.confirmDel = id;
@@ -1237,7 +1117,6 @@ async function deleteExpense(id) {
   refreshExpenseUI();
 }
 
-// ---------- split bill ----------
 function computeSplit() {
   const total = exp.list.reduce((s, e) => s + e.amount, 0);
   const paid = Object.fromEntries(PEOPLE.map(p => [p, 0]));
@@ -1248,7 +1127,6 @@ function computeSplit() {
     if (PEOPLE.includes(e.payer)) paid[e.payer] += e.amount; else unassigned += e.amount;
     if (e.shares) { Object.entries(e.shares).forEach(([p, v]) => { owed[p] += v; }); }
     else { const ps = participants(e); ps.forEach(p => { owed[p] += e.amount / ps.length; }); }
-    // Bagian yang sudah dilunasi = transfer dari orang itu ke pembayar bon.
     if (PEOPLE.includes(e.payer) && e.settled) {
       const sh = personShares(e);
       PEOPLE.forEach(n => { if (n !== e.payer && e.settled[n] && sh[n] > 0) { paid[n] += sh[n]; sent[n] += sh[n]; recv[e.payer] += sh[n]; settledTotal += sh[n]; } });
@@ -1256,7 +1134,6 @@ function computeSplit() {
   });
   exp.pay.forEach(x => { paid[x.from] += x.amount; sent[x.from] += x.amount; recv[x.to] += x.amount; payTotal += x.amount; });
   const balance = Object.fromEntries(PEOPLE.map(p => [p, Math.round(paid[p] - owed[p] - recv[p])]));
-  // Transfer langsung ke pembayar bon. Bagian yang sudah lunas tetap ditampilkan, hanya ditandai lunas.
   const cover = computeCover();
   const partsOf = Object.fromEntries(PEOPLE.map(f => [f, Object.fromEntries(PEOPLE.map(t => [t, []]))]));
   exp.list.slice().sort((a, b) => b.createdAt - a.createdAt).forEach(e => {
@@ -1266,7 +1143,7 @@ function computeSplit() {
       if (n !== e.payer && sh[n] > 0) partsOf[n][e.payer].push({ v: sh[n], done: !!(e.settled && e.settled[n]), cov: cover.get(e.id + '|' + n), desc: e.desc || e.category, day: dayLabel(e.day) });
     });
   });
-  const transfers = []; // satu baris per orang per pembayar; tidak digabung lintas arah
+  const transfers = [];
   PEOPLE.forEach(f => PEOPLE.forEach(t => {
     const parts = partsOf[f][t];
     const pays = exp.pay.filter(x => x.from === f && x.to === t).sort((x, y) => y.createdAt - x.createdAt);
@@ -1292,8 +1169,6 @@ const unsynced = () => exp.list.filter(e => !e.synced).sort((a, b) => a.createdA
 const sheetRange = () => `'${exp.cfg.tab.replace(/'/g, "''")}'!A:Q`;
 const DETAIL_TAB = 'Rincian Item';
 const detailRange = () => `'${DETAIL_TAB}'!A:O`;
-function absUrl(u) { try { return u ? new URL(u, location.href).href : ''; } catch (e) { return ''; } }
-// Bagian tiap orang (rupiah) untuk satu pengeluaran; jumlahnya selalu sama dengan nominal.
 function personShares(e) {
   const out = Object.fromEntries(PEOPLE.map(p => [p, 0]));
   if (e.shares) { Object.entries(e.shares).forEach(([p, v]) => { if (p in out) out[p] = v; }); return out; }
@@ -1303,17 +1178,13 @@ function personShares(e) {
   ps.forEach(p => { out[p] = base + (rest-- > 0 ? 1 : 0); });
   return out;
 }
-// Selisih pembulatan: kolom tiap orang dijumlah = bagian orang itu persis; kolom Total baris = angka asli bon.
-// Catatan: i.p pada item tersimpan = total baris (qty × harga satuan), bukan harga satuan.
-// Satu baris per item (per pengeluaran yang dikirim), lengkap dengan bagian tiap orang.
-// Pajak/service/diskon jadi baris sendiri. Jumlah tiap kolom orang = bagian orang itu di pengeluaran.
 function detailRows(e) {
   const head = [e.id, DAY_DATES[e.day] || '', dayLabel(e.day), e.desc, e.payer];
   const target = personShares(e);
   const single = () => [[...head, e.desc || e.category, 1, e.amount, e.amount, ...PEOPLE.map(p => target[p])]];
   const items = (e.items || []).filter(i => i && i.w && i.w.length);
   if (!items.length) return single();
-  const lines = []; // { name, q, unit, raw: {p: float} }
+  const lines = [];
   const base = Object.fromEntries(PEOPLE.map(p => [p, 0]));
   items.forEach(i => {
     const wt = p => ((i.q || 1) > 1 && i.x && i.x[p] > 0 ? i.x[p] : 1);
@@ -1340,16 +1211,16 @@ function detailRows(e) {
       done[p] += v;
       return v;
     });
-    return [...head, l.name, l.q, l.unit, l.total, ...vals]; // total baris = angka asli di bon; bagian per orang dibulatkan (selisih ±1–2 rupiah per baris)
+    return [...head, l.name, l.q, l.unit, l.total, ...vals];
   });
-  rows.push([...head, 'Subtotal', '', '', e.amount, ...PEOPLE.map(p => target[p])]); // penutup tiap bon
+  rows.push([...head, 'Subtotal', '', '', e.amount, ...PEOPLE.map(p => target[p])]);
   return rows;
 }
 function settledLabel(e) {
   const list = settledShares(e);
   if (!list.length) return '-';
   const done = list.filter(x => x.done);
-  const selfN = personShares(e)[e.payer] > 0 ? 1 : 0; // pembayar bon dihitung lunas otomatis
+  const selfN = personShares(e)[e.payer] > 0 ? 1 : 0;
   if (!done.length) return 'Belum ada';
   if (done.length === list.length) return 'Lunas semua';
   return done.map(x => x.n).join(', ') + ' (' + (done.length + selfN) + '/' + (list.length + selfN) + ')';
@@ -1376,39 +1247,39 @@ function renderSplit() {
   const pending = unsynced().length;
   const linked = !!(exp.cfg.spreadsheetId && exp.cfg.tab);
   const rowHtml = t => {
-        const k = t.from + '>' + t.to, open = !!transferOpen[k];
-        const doneAmt = t.lunas + t.paid;
-        const lbl = (txt, cls) => `<span class="text-[10px] font-bold ${cls}">${txt}</span>`;
-        const part = x => { const full = x.done || (x.cov && x.cov.full), prt = !full && x.cov && !x.cov.full ? x.cov.amt : 0; return `<li class="flex items-start justify-between gap-2 py-1"><span class="min-w-0 ${full ? 'text-slate-400' : 'text-slate-700'}">${escapeHtml(x.desc)} <span class="text-slate-400">· ${escapeHtml(x.day)}</span>${full ? ' ' + lbl('✓ Lunas', 'text-emerald-700') : ''}${prt ? ' ' + lbl('sudah ' + rupiah(prt), 'text-amber-700') : ''}</span><span class="shrink-0 font-semibold ${full ? 'text-slate-400 line-through' : 'text-slate-800'}">${rupiah(x.v)}</span></li>`; };
-        const pay = x => `<li class="flex items-center justify-between gap-2 py-1"><span class="min-w-0 text-slate-700">Transfer <span class="text-slate-400">· ${escapeHtml(new Date(x.createdAt || Date.now()).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' }))}</span></span><span class="shrink-0 flex items-center gap-2"><span class="font-semibold text-emerald-700">${rupiah(x.amount)}</span><button type="button" data-pay-del="${escapeHtml(x.id)}" class="text-[10px] font-semibold ${payConfirm === x.id ? 'text-white bg-rose-600' : 'text-rose-600 bg-rose-50'} rounded px-1.5 py-0.5">${payConfirm === x.id ? 'Sure?' : 'Delete'}</button></span></li>`;
-        const sec = txt => `<p class="mt-1.5 mb-0.5 text-[10px] font-bold uppercase tracking-wide text-slate-400">${txt}</p>`;
-        const draft = payDraft[k] !== undefined ? payDraft[k] : (t.amt > 0 ? String(t.amt) : '');
-        const shown = draft ? Number(draft).toLocaleString('id-ID') : '';
-        return `<li class="border rounded-lg overflow-hidden ${t.allDone ? 'bg-emerald-50 border-emerald-200' : 'bg-slate-50 border-slate-200'}">
-          <button type="button" data-tr-toggle="${escapeHtml(k)}" aria-expanded="${open}" class="w-full flex items-center gap-2 px-2.5 py-2 text-left text-xs hover:bg-black/5">
-            <span class="flex-1 min-w-0"><span class="font-bold">→ ${escapeHtml(t.to)}</span>${doneAmt > 0 && !t.allDone ? `<span class="block text-[10px] font-semibold text-emerald-700">sudah ${rupiah(doneAmt)} dari ${rupiah(t.total)}</span>` : ''}${t.extra ? `<span class="block text-[10px] font-semibold text-amber-700">lebih ${rupiah(t.extra)}</span>` : ''}</span>
-            ${t.allDone ? `<span class="shrink-0 font-bold text-emerald-700">✓ Lunas</span>` : `<span class="shrink-0 font-extrabold text-sm">${rupiah(t.amt)}</span>`}
-            <svg class="w-4 h-4 text-slate-400 shrink-0 transition-transform ${open ? 'rotate-180' : ''}" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          ${open ? `<div class="border-t border-slate-200 bg-white px-2.5 pb-2.5 pt-0.5 text-[11px]">
-            ${t.parts.length ? sec('Dari bon') + `<ul class="max-h-44 overflow-y-auto divide-y divide-slate-100">${t.parts.map(part).join('')}</ul>` : ''}
-            ${t.pays.length ? sec('Sudah transfer') + `<ul class="divide-y divide-slate-100">${t.pays.map(pay).join('')}</ul>` : ''}
-            <div class="mt-2 pt-1.5 border-t border-slate-100 space-y-0.5">
-              <div class="flex justify-between text-slate-500"><span>Total</span><span>${rupiah(t.total)}</span></div>
-              <div class="flex justify-between text-slate-500"><span>Sudah transfer</span><span>${rupiah(doneAmt)}</span></div>
-              <div class="flex justify-between font-bold text-slate-900"><span>Kurang</span><span>${rupiah(t.amt)}</span></div>
-            </div>
-            <div class="mt-2 pt-2.5 border-t border-slate-100">
-              <label for="pay-amt-${escapeHtml(k)}" class="block text-xs font-bold text-slate-700 mb-1.5">Transfer sekarang</label>
-              <div class="relative">
-                <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-sm font-bold text-slate-400 pointer-events-none">Rp</span>
-                <input id="pay-amt-${escapeHtml(k)}" data-pay-input="${escapeHtml(k)}" type="text" inputmode="numeric" autocomplete="off" placeholder="0" value="${escapeHtml(shown)}" class="w-full rounded-xl border border-slate-300 bg-white pl-11 pr-3 py-3 text-base font-bold text-slate-900 focus:ring-2 focus:ring-sage-500 outline-none" />
-              </div>
-              ${t.amt > 0 ? `<div class="flex gap-1.5 mt-2"><button type="button" data-pay-fill="${escapeHtml(k)}" data-amt="${t.amt}" class="text-[11px] font-bold text-sage-700 bg-sage-50 hover:bg-sage-100 border border-sage-200 rounded-full px-3 py-1">Semua</button>${t.amt >= 2 ? `<button type="button" data-pay-fill="${escapeHtml(k)}" data-amt="${Math.round(t.amt / 2)}" class="text-[11px] font-bold text-sage-700 bg-sage-50 hover:bg-sage-100 border border-sage-200 rounded-full px-3 py-1">Setengah</button>` : ''}</div>` : ''}
-              <button type="button" data-pay-add="${escapeHtml(k)}" class="mt-2.5 w-full text-sm font-bold text-white bg-sage-600 hover:bg-sage-700 rounded-xl px-4 py-3">Save</button>
-            </div>
-          </div>` : ''}
-        </li>`;
+    const k = t.from + '>' + t.to, open = !!transferOpen[k];
+    const doneAmt = t.lunas + t.paid;
+    const lbl = (txt, cls) => `<span class="text-[10px] font-bold ${cls}">${txt}</span>`;
+    const part = x => { const full = x.done || (x.cov && x.cov.full), prt = !full && x.cov && !x.cov.full ? x.cov.amt : 0; return `<li class="flex items-start justify-between gap-2 py-1"><span class="min-w-0 ${full ? 'text-slate-400' : 'text-slate-700'}">${escapeHtml(x.desc)} <span class="text-slate-400">· ${escapeHtml(x.day)}</span>${full ? ' ' + lbl('✓ Lunas', 'text-emerald-700') : ''}${prt ? ' ' + lbl('sudah ' + rupiah(prt), 'text-amber-700') : ''}</span><span class="shrink-0 font-semibold ${full ? 'text-slate-400 line-through' : 'text-slate-800'}">${rupiah(x.v)}</span></li>`; };
+    const pay = x => `<li class="flex items-center justify-between gap-2 py-1"><span class="min-w-0 text-slate-700">Transfer <span class="text-slate-400">· ${escapeHtml(new Date(x.createdAt || Date.now()).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' }))}</span></span><span class="shrink-0 flex items-center gap-2"><span class="font-semibold text-emerald-700">${rupiah(x.amount)}</span><button type="button" data-pay-del="${escapeHtml(x.id)}" class="text-[10px] font-semibold ${payConfirm === x.id ? 'text-white bg-rose-600' : 'text-rose-600 bg-rose-50'} rounded px-1.5 py-0.5">${payConfirm === x.id ? 'Sure?' : 'Delete'}</button></span></li>`;
+    const sec = txt => `<p class="mt-1.5 mb-0.5 text-[10px] font-bold uppercase tracking-wide text-slate-400">${txt}</p>`;
+    const draft = payDraft[k] !== undefined ? payDraft[k] : (t.amt > 0 ? String(t.amt) : '');
+    const shown = draft ? Number(draft).toLocaleString('id-ID') : '';
+    return `<li class="border rounded-lg overflow-hidden ${t.allDone ? 'bg-emerald-50 border-emerald-200' : 'bg-slate-50 border-slate-200'}">
+      <button type="button" data-tr-toggle="${escapeHtml(k)}" aria-expanded="${open}" class="w-full flex items-center gap-2 px-2.5 py-2 text-left text-xs hover:bg-black/5">
+        <span class="flex-1 min-w-0"><span class="font-bold">→ ${escapeHtml(t.to)}</span>${doneAmt > 0 && !t.allDone ? `<span class="block text-[10px] font-semibold text-emerald-700">sudah ${rupiah(doneAmt)} dari ${rupiah(t.total)}</span>` : ''}${t.extra ? `<span class="block text-[10px] font-semibold text-amber-700">lebih ${rupiah(t.extra)}</span>` : ''}</span>
+        ${t.allDone ? `<span class="shrink-0 font-bold text-emerald-700">✓ Lunas</span>` : `<span class="shrink-0 font-extrabold text-sm">${rupiah(t.amt)}</span>`}
+        <svg class="w-4 h-4 text-slate-400 shrink-0 transition-transform ${open ? 'rotate-180' : ''}" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      ${open ? `<div class="border-t border-slate-200 bg-white px-2.5 pb-2.5 pt-0.5 text-[11px]">
+        ${t.parts.length ? sec('Dari bon') + `<ul class="max-h-44 overflow-y-auto divide-y divide-slate-100">${t.parts.map(part).join('')}</ul>` : ''}
+        ${t.pays.length ? sec('Sudah transfer') + `<ul class="divide-y divide-slate-100">${t.pays.map(pay).join('')}</ul>` : ''}
+        <div class="mt-2 pt-1.5 border-t border-slate-100 space-y-0.5">
+          <div class="flex justify-between text-slate-500"><span>Total</span><span>${rupiah(t.total)}</span></div>
+          <div class="flex justify-between text-slate-500"><span>Sudah transfer</span><span>${rupiah(doneAmt)}</span></div>
+          <div class="flex justify-between font-bold text-slate-900"><span>Kurang</span><span>${rupiah(t.amt)}</span></div>
+        </div>
+        <div class="mt-2 pt-2.5 border-t border-slate-100">
+          <label for="pay-amt-${escapeHtml(k)}" class="block text-xs font-bold text-slate-700 mb-1.5">Transfer sekarang</label>
+          <div class="relative">
+            <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-sm font-bold text-slate-400 pointer-events-none">Rp</span>
+            <input id="pay-amt-${escapeHtml(k)}" data-pay-input="${escapeHtml(k)}" type="text" inputmode="numeric" autocomplete="off" placeholder="0" value="${escapeHtml(shown)}" class="w-full rounded-xl border border-slate-300 bg-white pl-11 pr-3 py-3 text-base font-bold text-slate-900 focus:ring-2 focus:ring-sage-500 outline-none" />
+          </div>
+          ${t.amt > 0 ? `<div class="flex gap-1.5 mt-2"><button type="button" data-pay-fill="${escapeHtml(k)}" data-amt="${t.amt}" class="text-[11px] font-bold text-sage-700 bg-sage-50 hover:bg-sage-100 border border-sage-200 rounded-full px-3 py-1">Semua</button>${t.amt >= 2 ? `<button type="button" data-pay-fill="${escapeHtml(k)}" data-amt="${Math.round(t.amt / 2)}" class="text-[11px] font-bold text-sage-700 bg-sage-50 hover:bg-sage-100 border border-sage-200 rounded-full px-3 py-1">Setengah</button>` : ''}</div>` : ''}
+          <button type="button" data-pay-add="${escapeHtml(k)}" class="mt-2.5 w-full text-sm font-bold text-white bg-sage-600 hover:bg-sage-700 rounded-xl px-4 py-3">Save</button>
+        </div>
+      </div>` : ''}
+    </li>`;
   };
   const incoming = PEOPLE.map(n => [n, s.transfers.filter(t => t.to === n).reduce((a, t) => a + t.amt, 0)]).filter(([, v]) => v > 0);
   const groupsHtml = PEOPLE.map(f => {
@@ -1438,7 +1309,7 @@ function renderSplit() {
         <button type="button" data-sheet-cfg-toggle class="text-[11px] font-bold text-slate-700 bg-white border border-slate-200 rounded-lg px-2.5 py-1">${sheetCfgOpen ? 'Hide' : 'Change'}</button>
       </div>` : '<p class="text-[11px] font-bold text-slate-600">Hubungkan spreadsheet</p>'}
       <div id="sheet-cfg-form" class="space-y-2 ${linked && !sheetCfgOpen ? 'hidden' : ''}">
-                <label for="sheet-url" class="sr-only">Link spreadsheet</label>
+        <label for="sheet-url" class="sr-only">Link spreadsheet</label>
         <input id="sheet-url" type="text" placeholder="Tempel link Google Sheets…" value="${escapeHtml(exp.cfg.spreadsheetId ? 'https://docs.google.com/spreadsheets/d/' + exp.cfg.spreadsheetId : '')}" class="${inputCls()}" />
         <div class="flex items-center gap-2"><label for="sheet-tab" class="text-[11px] font-semibold text-slate-600 shrink-0">Nama tab catatan</label><input id="sheet-tab" type="text" maxlength="60" value="${escapeHtml(exp.cfg.tab)}" class="${inputCls()}" /></div>
         <div class="flex flex-wrap gap-2">
@@ -1448,7 +1319,6 @@ function renderSplit() {
         <p class="text-[11px] text-slate-400">Judul kolom cukup ditulis sekali, di tab yang masih kosong. Tab catatan dan tab <strong>Rincian Item</strong> harus sudah ada.</p>
       </div>
       <div class="space-y-1.5">
-        
         <button type="button" id="btn-sheet-sync" ${pending ? '' : 'disabled'} class="w-full text-sm font-bold text-white bg-sage-600 hover:bg-sage-700 disabled:opacity-50 rounded-xl px-3 py-2.5">${pending ? 'Send ' + pending + ' new expense' + (pending > 1 ? 's' : '') + ' to Sheets' : '✓ All expenses sent'}</button>
         <button type="button" id="btn-sheet-lunas" ${exp.list.some(e => e.synced) ? '' : 'disabled'} class="w-full text-xs font-bold text-sage-700 bg-sage-50 hover:bg-sage-100 disabled:opacity-50 border border-sage-200 rounded-xl px-3 py-2">Update paid status in Sheets</button>
         <p class="text-[11px] text-slate-400">Sudah ada yang lunas setelah dikirim? Tekan Update paid status untuk memperbarui kolom Sudah lunas.</p>
@@ -1465,10 +1335,8 @@ function renderSplit() {
       </div>
     </div>`;
   fitTransferList();
-  if (keepPay) { const n = document.querySelector('[data-pay-input="' + keepPay[0] + '"]'); if (n) { n.focus(); try { n.setSelectionRange(keepPay[1], keepPay[1]); } catch (e) { /* abaikan */ } } }
+  if (keepPay) { const n = document.querySelector('[data-pay-input="' + keepPay[0] + '"]'); if (n) { n.focus(); try { n.setSelectionRange(keepPay[1], keepPay[1]); } catch (e) {} } }
 }
-
-// Daftar transfer dibatasi tingginya dan di-scroll; bila ada baris terbuka dibiarkan memanjang (hindari scroll di dalam scroll).
 function fitTransferList() {
   const el = document.querySelector('#split-body [data-tr-list]');
   if (!el) return;
@@ -1488,8 +1356,8 @@ function readSheetInputs() {
 }
 async function saveSheetCfg() {
   if (!readSheetInputs()) return false;
-  try { localStorage.setItem(SHEET_CFG_KEY, JSON.stringify(exp.cfg)); } catch (e) { /* abaikan */ }
-  if (exp.db) { try { await exp.db.doc('config/sheet').set({ spreadsheetId: exp.cfg.spreadsheetId, tab: exp.cfg.tab }); } catch (e) { /* hanya lokal */ } }
+  try { localStorage.setItem(SHEET_CFG_KEY, JSON.stringify(exp.cfg)); } catch (e) {}
+  if (exp.db) { try { await exp.db.doc('config/sheet').set({ spreadsheetId: exp.cfg.spreadsheetId, tab: exp.cfg.tab }); } catch (e) {} }
   sheetMsg('Link dan nama tab tersimpan.', true);
   return true;
 }
@@ -1508,7 +1376,7 @@ async function syncToSheets() {
     try { await sheetAppend(rows.flatMap(detailRows), detailRange()); }
     catch (err) { detailErr = (err && err.message) || 'periksa tab ' + DETAIL_TAB; }
     let failed = 0;
-    for (const e of rows) { // tandai sudah terkirim agar tidak dobel
+    for (const e of rows) {
       try {
         if (exp.db && !e.id.startsWith('local-')) await exp.db.doc('expenses/' + e.id).update({ synced: true });
         else { e.synced = true; saveLocalExpenses(); }
@@ -1523,7 +1391,7 @@ function parseSheetValues(res) {
   let p = res && res.payload !== undefined ? res.payload : res;
   if (typeof p === 'string') { try { p = JSON.parse(p); } catch (e) { p = null; } }
   if (!p && res && Array.isArray(res.content)) {
-    for (const c of res.content) { try { const j = JSON.parse(c.text); if (j && j.values) { p = j; break; } } catch (e) { /* lewati */ } }
+    for (const c of res.content) { try { const j = JSON.parse(c.text); if (j && j.values) { p = j; break; } } catch (e) {} }
   }
   return p && Array.isArray(p.values) ? p.values : [];
 }
@@ -1539,7 +1407,7 @@ async function updatePaidStatus() {
     if (vals.length < 2) { sheetMsg('Tab "' + exp.cfg.tab + '" belum berisi data.'); return; }
     const rowOf = new Map();
     vals.forEach((r, i) => { if (i > 0 && r && r[0] && !rowOf.has(String(r[0]))) rowOf.set(String(r[0]), i); });
-    const col = vals.map(r => [r && r[16] != null ? String(r[16]) : '']); // isi lama kolom Q dipertahankan
+    const col = vals.map(r => [r && r[16] != null ? String(r[16]) : '']);
     let changed = 0, missing = 0;
     exp.list.filter(e => e.synced).forEach(e => {
       const i = rowOf.get(e.id);
@@ -1569,7 +1437,6 @@ async function copyTsv(detail) {
 
 const scanChoice = { day: '' };
 
-// ---------- lihat foto bon ----------
 function openBon(url, title) {
   const img = $('bon-img'); const t = $('bon-title');
   if (!img || !/^(\/_blob\/|https:\/\/)/.test(url)) return;
@@ -1582,7 +1449,6 @@ function openBon(url, title) {
 }
 function closeBon() { closeModal('bon-modal'); const img = $('bon-img'); if (img) img.removeAttribute('src'); }
 
-// ---------- inisialisasi ----------
 function setExpenses(list) { exp.list = list; refreshExpenseUI(); }
 
 async function initExpenses() {
@@ -1600,7 +1466,7 @@ async function initExpenses() {
         saveLocalExpenses();
         return;
       }
-    } catch (e) { /* fallback ke lokal */ }
+    } catch (e) {}
   }
   const c = window.claude;
   if (!c || typeof c.use !== 'function') { exp.status = 'local'; exp.pay = loadLocalPayments(); setExpenses(loadLocalExpenses()); return; }
@@ -1614,7 +1480,7 @@ async function initExpenses() {
   listenEdits(db);
   db.collection('payments').onSnapshot(
     snap => setPayments(snap.docs.map(d => d.exists ? sanitizePayment(d.id, d.data()) : null).filter(Boolean)),
-    () => { /* pembayaran tidak tersedia; tagihan tetap dihitung dari bon */ }
+    () => {}
   );
   db.collection('expenses').onSnapshot(
     snap => setExpenses(snap.docs.map(d => d.exists ? sanitizeExpense(d.id, d.data()) : null).filter(Boolean)),
@@ -1627,13 +1493,15 @@ async function initExpenses() {
       if (typeof d.spreadsheetId === 'string' && /^[\w-]{10,100}$/.test(d.spreadsheetId)) exp.cfg.spreadsheetId = d.spreadsheetId;
       if (typeof d.tab === 'string' && d.tab.trim()) exp.cfg.tab = d.tab.trim().slice(0, 60);
     }
-  } catch (e) { /* abaikan */ }
+  } catch (e) {}
   refreshExpenseUI();
 }
 
 function bindExpenseEvents() {
   const c = $('itinerary-container');
   c.addEventListener('click', e => {
+    const ed = e.target.closest('[data-exp-edit]');
+    if (ed) { openEditExpense(ed.dataset.expEdit); return; }
     const d = e.target.closest('[data-exp-del]');
     if (d) { deleteExpense(d.dataset.expDel); return; }
     const st = e.target.closest('[data-settle]');
@@ -1696,28 +1564,15 @@ document.addEventListener('DOMContentLoaded', () => { bindExpenseEvents(); initE
 if (document.readyState !== 'loading') { bindExpenseEvents(); initExpenses(); }
 
 // =========================================
-// SCAN BON & SPLIT PER ITEM
-// Foto bon dibaca Claude (capability `sample`), hasilnya bisa dikoreksi, lalu tiap item
-// ditandai siapa saja yang ikut. Pajak/service/diskon dibagi sebanding porsi masing-masing.
+// SCAN BON, EDIT PENGELUARAN & SPLIT PER ITEM
 // =========================================
-const scan = { open: false, day: '', blob: null, previewUrl: '', merchant: '', cat: 'Makan', payer: '', tax: 0, service: 0, discount: 0, items: [], status: '', statusOk: true, busy: false, reading: false };
+const scan = { open: false, editId: '', existingReceiptId: '', existingSettled: {}, existingCreatedAt: 0, day: '', blob: null, previewUrl: '', merchant: '', cat: 'Makan', payer: '', tax: 0, service: 0, discount: 0, items: [], status: '', statusOk: true, busy: false, reading: false };
 const itemTotal = it => Math.max(0, (it.q || 1) * (it.u || 0));
 const blankItem = w => ({ n: '', q: 1, u: 0, w: new Set(w || []), wt: Object.fromEntries((w || []).map(p => [p, 1])) });
-// Porsi per orang dalam satu item. Hanya berlaku bila qty > 1 (mis. 4 soto: Adi 1,5 + Alwan 1,5 + Windy 1).
 const wtOf = (it, p) => ((it.q || 1) > 1 && it.wt && it.wt[p] > 0 ? it.wt[p] : 1);
 const fmtW = n => String(n).replace('.', ',');
 const scanExtra = () => scan.tax + scan.service - scan.discount;
 const moneyIn = v => Math.min(MAX_AMOUNT, parseInt(String(v).replace(/\D/g, ''), 10) || 0);
-
-const SCAN_PROMPT = `Kamu membaca foto struk/bon belanja atau makan (biasanya Indonesia, Rupiah).
-Balas HANYA JSON dengan bentuk:
-{"merchant": string, "items": [{"name": string, "qty": number, "total": number}], "tax": number, "service": number, "discount": number, "total": number}
-Aturan:
-- "total" pada tiap item adalah harga baris itu (qty x harga satuan), dalam Rupiah utuh tanpa titik/koma ribuan.
-- "tax" = pajak (PB1/PPN), "service" = service charge, "discount" = total diskon/potongan (angka positif). Isi 0 bila tidak ada. Pembulatan kecil digabung ke "tax".
-- "total" paling bawah adalah total akhir yang harus dibayar.
-- Jangan masukkan baris subtotal, pajak, service, atau total sebagai item.
-- Jika foto bukan struk atau tidak terbaca, balas {"merchant":"","items":[],"tax":0,"service":0,"discount":0,"total":0}.`;
 
 function sanitizeScanResult(r) {
   const items = (r && Array.isArray(r.items) ? r.items : []).slice(0, 60).map(x => {
@@ -1725,7 +1580,6 @@ function sanitizeScanResult(r) {
     if (!Number.isFinite(p) || p <= 0 || p > MAX_AMOUNT) return null;
     const q = Math.round(Number(x.qty));
     const name = (typeof x.name === 'string' ? x.name : '').trim().slice(0, 60) || 'Item';
-    // qty dipakai hanya bila harga baris habis dibagi qty; kalau tidak, simpan sebagai 1 baris.
     if (q > 1 && q <= 999 && p % q === 0) return { n: name, q, u: p / q, w: new Set(), wt: {} };
     return { n: q > 1 ? `${q}× ${name}` : name, q: 1, u: p, w: new Set(), wt: {} };
   }).filter(Boolean);
@@ -1737,7 +1591,6 @@ function sanitizeScanResult(r) {
   };
 }
 
-// Bagi total ke tiap orang. Hasilnya dijamin berjumlah persis total (sisa pembulatan ke porsi terbesar).
 function allocateScan(items, extra) {
   const base = Object.fromEntries(PEOPLE.map(p => [p, 0]));
   let unassigned = 0;
@@ -1775,7 +1628,7 @@ function ensureScanModal() {
   document.body.appendChild(m);
   m.addEventListener('click', e => {
     if (e.target === m || e.target.closest('[data-scan-close]')) { closeScan(); return; }
-    const t = e.target.closest('[data-sw]');       // toggle orang pada item
+    const t = e.target.closest('[data-sw]');
     if (t) { const [i, p] = t.dataset.sw.split('|'); const it = scan.items[+i]; if (it && PEOPLE.includes(p)) { if (it.w.has(p)) { it.w.delete(p); delete it.wt[p]; } else { it.w.add(p); it.wt[p] = 1; } renderScan(); } return; }
     const st = e.target.closest('[data-sstep]');
     if (st) { const [i, p, d] = st.dataset.sstep.split('|'); const it = scan.items[+i]; if (it && it.w.has(p)) { it.wt[p] = Math.min(999, Math.max(0.5, (it.wt[p] || 1) + (d === '+' ? 0.5 : -0.5))); renderScan(); } return; }
@@ -1787,11 +1640,11 @@ function ensureScanModal() {
     if (e.target.closest('[data-sallall]')) { scan.items.forEach(it => { it.w = new Set(PEOPLE); PEOPLE.forEach(p => { if (!(it.wt[p] > 0)) it.wt[p] = 1; }); }); renderScan(); return; }
     if (e.target.closest('[data-ssave]')) saveScan();
   });
-  m.addEventListener('input', e => {                // ketik tanpa render ulang agar fokus tidak hilang
+  m.addEventListener('input', e => {
     const el = e.target;
     if (el.dataset.sname !== undefined) scan.items[+el.dataset.sname].n = el.value.slice(0, 60);
     else if (el.dataset.sunit !== undefined) { scan.items[+el.dataset.sunit].u = moneyIn(el.value); updateItemTotal(+el.dataset.sunit); renderScanSummary(); }
-    else if (el.dataset.sqty !== undefined) { { const it = scan.items[+el.dataset.sqty]; const was = (it.q || 1) > 1; it.q = Math.min(999, moneyIn(el.value)); updateItemTotal(+el.dataset.sqty); if (was !== ((it.q || 1) > 1)) { renderScan(); const f = document.querySelector(`[data-sqty="${el.dataset.sqty}"]`); if (f) { f.focus(); f.setSelectionRange(f.value.length, f.value.length); } } else renderScanSummary(); } }
+    else if (el.dataset.sqty !== undefined) { const it = scan.items[+el.dataset.sqty]; const was = (it.q || 1) > 1; it.q = Math.min(999, moneyIn(el.value)); updateItemTotal(+el.dataset.sqty); if (was !== ((it.q || 1) > 1)) { renderScan(); const f = document.querySelector(`[data-sqty="${el.dataset.sqty}"]`); if (f) { f.focus(); f.setSelectionRange(f.value.length, f.value.length); } } else renderScanSummary(); }
     else if (['scan-tax', 'scan-service', 'scan-discount'].includes(el.id)) { scan[el.id.slice(5)] = moneyIn(el.value); renderScanSummary(); }
     else if (el.id === 'scan-merchant') scan.merchant = el.value.slice(0, 80);
   });
@@ -1811,12 +1664,57 @@ function updateItemTotal(i) {
 function closeScan() {
   if (scan.busy) return;
   scan.open = false;
-  if (scan.previewUrl) { URL.revokeObjectURL(scan.previewUrl); scan.previewUrl = ''; }
+  scan.editId = '';
+  if (scan.previewUrl) {
+    if (scan.previewUrl.startsWith('blob:')) URL.revokeObjectURL(scan.previewUrl);
+    scan.previewUrl = '';
+  }
   const m = $('scan-modal'); if (m) { m.classList.add('hidden'); m.classList.remove('flex'); }
 }
 
+function openEditExpense(id) {
+  const e = exp.list.find(x => x.id === id);
+  if (!e) return;
+  const loadedItems = (e.items && e.items.length)
+    ? e.items.map(it => {
+        const q = it.q || 1;
+        const u = q > 0 ? Math.round(it.p / q) : it.p;
+        const w = new Set(it.w && it.w.length ? it.w : PEOPLE);
+        const wt = Object.assign({}, it.x || {});
+        w.forEach(p => { if (!(wt[p] > 0)) wt[p] = 1; });
+        return { n: it.n || '', q, u, w, wt };
+      })
+    : [{ n: e.desc || e.category, q: 1, u: e.amount, w: new Set(e.shares ? Object.keys(e.shares) : participants(e)), wt: {} }];
+
+  Object.assign(scan, {
+    open: true,
+    editId: e.id,
+    existingReceiptId: e.receiptId || '',
+    existingSettled: Object.assign({}, e.settled || {}),
+    existingCreatedAt: e.createdAt || Date.now(),
+    day: e.day,
+    blob: null,
+    previewUrl: receiptUrl(e) || '',
+    merchant: e.desc || '',
+    cat: e.category || 'Lainnya',
+    payer: e.payer || '',
+    tax: (e.fees && e.fees.tax) || 0,
+    service: (e.fees && e.fees.service) || 0,
+    discount: (e.fees && e.fees.discount) || 0,
+    items: loadedItems,
+    status: 'Edit rincian pengeluaran lalu tekan Save changes.',
+    statusOk: true,
+    busy: false,
+    reading: false,
+  });
+  const m = ensureScanModal();
+  m.classList.remove('hidden'); m.classList.add('flex');
+  $('scan-title').textContent = 'Edit pengeluaran';
+  renderScan();
+}
+
 async function openScan(dayId, file) {
-  Object.assign(scan, { open: true, day: dayId, blob: null, merchant: '', cat: 'Makan', payer: '', tax: 0, service: 0, discount: 0, items: [], status: '', statusOk: true, busy: false, reading: true });
+  Object.assign(scan, { open: true, editId: '', existingReceiptId: '', existingSettled: {}, existingCreatedAt: 0, day: dayId, blob: null, merchant: '', cat: 'Makan', payer: '', tax: 0, service: 0, discount: 0, items: [], status: '', statusOk: true, busy: false, reading: true });
   const m = ensureScanModal();
   m.classList.remove('hidden'); m.classList.add('flex');
   $('scan-title').textContent = file ? 'Scan bon & split per item' : 'Tambah pengeluaran';
@@ -1827,7 +1725,7 @@ async function openScan(dayId, file) {
   }
   try { scan.blob = await compressImage(file); }
   catch (err) { scan.reading = false; scan.status = err.message; scan.statusOk = false; renderScan(); return; }
-  if (scan.previewUrl) URL.revokeObjectURL(scan.previewUrl);
+  if (scan.previewUrl && scan.previewUrl.startsWith('blob:')) URL.revokeObjectURL(scan.previewUrl);
   scan.previewUrl = URL.createObjectURL(scan.blob);
   renderScan();
 
@@ -1926,8 +1824,9 @@ function renderScanSummary() {
   el.innerHTML = `<div class="flex justify-between font-extrabold text-slate-900 mb-1"><span>Total</span><span>${rupiah(a.total)}</span></div>
     <ul class="space-y-0.5 text-slate-700">${lines || '<li class="text-slate-500">Pilih siapa yang ikut di tiap item.</li>'}</ul>
     ${a.unassigned ? `<p class="mt-1 font-semibold text-amber-700">${rupiah(a.unassigned)} belum ada yang dipilih.</p>` : ''}`;
+  const btnText = scan.editId ? (scan.busy ? 'Saving…' : 'Save changes') : (scan.busy ? 'Saving…' : 'Save expense');
   foot.innerHTML = `<p class="text-[11px] min-h-[1rem] mb-1.5 font-semibold ${scan.statusOk ? 'text-emerald-700' : 'text-rose-600'}" id="scan-msg"></p>
-    <button type="button" data-ssave class="w-full text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 rounded-xl px-3 py-2.5 transition" ${scan.busy || scan.reading ? 'disabled' : ''}>${scan.busy ? 'Saving…' : 'Save expense'}</button>`;
+    <button type="button" data-ssave class="w-full text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 rounded-xl px-3 py-2.5 transition" ${scan.busy || scan.reading ? 'disabled' : ''}>${btnText}</button>`;
 }
 
 async function saveScan() {
@@ -1944,18 +1843,66 @@ async function saveScan() {
 
   scan.busy = true; renderScanSummary();
   try {
-    let receiptId = '';
-    if (scan.blob && exp.assets) {
-      const up = await exp.assets.upload(scan.blob);
-      receiptId = up && up.id ? String(up.id) : '';
+    let receiptId = scan.editId ? (scan.existingReceiptId || '') : '';
+    if (scan.blob) {
+      if (exp.assets) {
+        const up = await exp.assets.upload(scan.blob);
+        receiptId = up && up.id ? String(up.id) : receiptId;
+      } else if (exp.status === 'shared' && typeof GAS_URL === 'string') {
+        const base64 = await new Promise((resolve, reject) => {
+          const fr = new FileReader();
+          fr.onload = () => resolve(String(fr.result).split(',')[1] || '');
+          fr.onerror = reject;
+          fr.readAsDataURL(scan.blob);
+        });
+        const upGas = await gasCall('uploadReceipt', {
+          base64,
+          mimeType: scan.blob.type || 'image/jpeg',
+          filename: 'bon-' + scan.day + '-' + Date.now() + '.jpg',
+        });
+        if (upGas && upGas.url) receiptId = upGas.url;
+      }
     }
+
     const body = {
       day: scan.day, category: scan.cat, split: [], shares,
       items: items.map(it => ({ n: it.n.trim().slice(0, 80), q: it.q || 1, p: itemTotal(it), w: [...it.w], x: (it.q || 1) > 1 ? Object.fromEntries([...it.w].map(p => [p, wtOf(it, p)])) : {} })),
       desc: scan.merchant.trim().slice(0, 120), amount: a.total, payer: scan.payer,
       fees: { tax: scan.tax, service: scan.service, discount: scan.discount },
-      receiptId, createdAt: Date.now(), synced: false,
+      receiptId,
+      settled: scan.editId ? Object.assign({}, scan.existingSettled) : {},
+      createdAt: scan.editId ? scan.existingCreatedAt : Date.now(),
+      synced: false,
     };
+
+    if (scan.editId) {
+      const id = scan.editId;
+      body.id = id;
+      if (exp.db && !id.startsWith('local-')) await exp.db.doc('expenses/' + id).update(body);
+      else if (exp.status === 'shared' && !id.startsWith('local-')) {
+        const tempObj = sanitizeExpense(id, body);
+        await gasCall('updateExpense', {
+          id,
+          expense: body,
+          sheetRow: sheetRow(tempObj),
+          detailRows: detailRows(tempObj),
+        });
+        body.synced = true;
+        const idx = exp.list.findIndex(x => x.id === id);
+        if (idx >= 0) exp.list[idx] = sanitizeExpense(id, body);
+        saveLocalExpenses();
+        refreshExpenseUI();
+      } else {
+        const idx = exp.list.findIndex(x => x.id === id);
+        if (idx >= 0) exp.list[idx] = sanitizeExpense(id, body);
+        saveLocalExpenses();
+        refreshExpenseUI();
+      }
+      scan.busy = false; closeScan();
+      showToast('Pengeluaran diperbarui');
+      return;
+    }
+
     if (exp.db) await exp.db.collection('expenses').doc().set(body);
     else if (exp.status === 'shared') {
       const tempObj = sanitizeExpense('tmp', body);
@@ -1975,29 +1922,21 @@ async function saveScan() {
       refreshExpenseUI();
     }
     scan.busy = false; closeScan();
-    showToast(receiptId ? 'Bon tersimpan dan dibagi per item' : 'Tersimpan (tanpa foto bon)');
+    showToast(receiptId ? 'Bon tersimpan ke Drive' : 'Tersimpan (tanpa foto bon)');
   } catch (err) {
     scan.busy = false; renderScanSummary();
     msg(err && err.code === 'invalid_argument' ? 'Tidak bisa menyimpan: akunmu perlu akses Contributor atau Editor.' : 'Gagal menyimpan: ' + ((err && err.message) || 'silakan coba lagi.'));
   }
 }
 
-// =========================================
-// EDIT AGENDA (item & ringkasan hari)
-// Perubahan pada agenda bawaan disimpan di data bersama (koleksi "edits") agar semua orang melihat
-// hal yang sama; tanpa data bersama tersimpan lokal. Agenda tambahan selalu lokal.
-// =========================================
 const editCtx = { open: false, kind: '', id: '' };
 const EDIT_INPUT = () => inputCls();
-
 function effectiveLinks(item) {
   if (item.links && item.links.length) return item.links.map(l => ({ label: l.label, url: l.url }));
   const u = mapLink(item);
   return u ? [{ label: 'Open Maps', url: u }] : [];
 }
 const linksToText = links => links.map(l => `${l.label} | ${l.url}`).join('\n');
-
-// Satu baris = satu tombol Maps: "Label | https://..." atau cukup URL, atau nama tempat (dicari di Maps).
 function parseLinksText(text) {
   const out = [];
   for (const raw of String(text || '').split('\n')) {
@@ -2006,19 +1945,14 @@ function parseLinksText(text) {
     let label = bar >= 0 ? line.slice(0, bar).trim() : '';
     let target = (bar >= 0 ? line.slice(bar + 1) : line).trim();
     if (!target) return { error: 'Ada baris link yang kosong setelah tanda "|".' };
-    if (/^https?:\/\//i.test(target)) {
-      if (!/^https:\/\//.test(target)) return { error: 'Link harus diawali https://' };
-    } else {
-      label = label || target.slice(0, 40);
-      target = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(target.slice(0, 120));
-    }
+    if (/^https?:\/\//i.test(target)) { if (!/^https:\/\//.test(target)) return { error: 'Link harus diawali https://' }; }
+    else { label = label || target.slice(0, 40); target = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(target.slice(0, 120)); }
     if (target.length > 300) return { error: 'Link terlalu panjang.' };
     out.push({ label: label || (out.length ? `Maps ${out.length + 1}` : 'Open Maps'), url: target });
     if (out.length > 6) return { error: 'Maksimal 6 link.' };
   }
   return { links: out };
 }
-
 function ensureEditModal() {
   let m = $('edit-modal'); if (m) return m;
   m = document.createElement('div');
@@ -2049,17 +1983,12 @@ function ensureEditModal() {
   m.querySelector('#edit-form').addEventListener('submit', e => { e.preventDefault(); saveEdit(); });
   return m;
 }
-
 function editField(id, label, value, opts = {}) {
   const v = escapeHtml(value || '');
-  const input = opts.area
-    ? `<textarea id="${id}" rows="${opts.rows || 2}" maxlength="${opts.max || 400}" class="${EDIT_INPUT()}">${v}</textarea>`
-    : `<input id="${id}" type="text" maxlength="${opts.max || 120}" value="${v}" class="${EDIT_INPUT()}" />`;
+  const input = opts.area ? `<textarea id="${id}" rows="${opts.rows || 2}" maxlength="${opts.max || 400}" class="${EDIT_INPUT()}">${v}</textarea>` : `<input id="${id}" type="text" maxlength="${opts.max || 120}" value="${v}" class="${EDIT_INPUT()}" />`;
   return `<div><label for="${id}" class="block text-xs font-semibold text-slate-600 mb-1">${label}</label>${input}${opts.hint ? `<p class="text-[10px] text-slate-500 mt-0.5">${opts.hint}</p>` : ''}</div>`;
 }
-
 function findBaseItem(id) { return BASE_ITEMS.find(i => i.id === id); }
-
 function openEdit(kind, id) {
   const m = ensureEditModal();
   editCtx.kind = kind; editCtx.id = id; editCtx.open = true;
@@ -2068,8 +1997,7 @@ function openEdit(kind, id) {
   if (kind === 'day') {
     const d = dayView(DAY_META.find(x => x.id === id) || {});
     $('edit-title').textContent = 'Edit ringkasan ' + (d.tab || '');
-    form.innerHTML = editField('ef-subtitle', 'Ringkasan hari', d.subtitle, { max: 200 })
-      + editField('ef-drive', 'Est. Perjalanan', d.totalDrive) + editField('ef-active', 'Est. Aktivitas', d.totalActive);
+    form.innerHTML = editField('ef-subtitle', 'Ringkasan hari', d.subtitle, { max: 200 }) + editField('ef-drive', 'Est. Perjalanan', d.totalDrive) + editField('ef-active', 'Est. Aktivitas', d.totalActive);
     $('edit-reset').classList.toggle('hidden', !state.edits.days[id]);
   } else {
     const item = getActiveItems().find(i => i.id === id); if (!item) return;
@@ -2094,29 +2022,20 @@ function openEdit(kind, id) {
   m.classList.remove('hidden'); m.classList.add('flex');
   const first = form.querySelector('input,textarea'); if (first) first.focus();
 }
-
-function closeEdit() {
-  editCtx.open = false;
-  const m = $('edit-modal'); if (m) { m.classList.add('hidden'); m.classList.remove('flex'); }
-}
-
-// Simpan ke data bersama (atau lokal). data === null berarti hapus (kembali ke asli).
+function closeEdit() { editCtx.open = false; const m = $('edit-modal'); if (m) { m.classList.add('hidden'); m.classList.remove('flex'); } }
 async function persistEdit(key, data) {
   if (exp.db) {
     const ref = exp.db.doc('edits/' + key);
     if (data) await ref.set(Object.assign({}, data, { updatedAt: Date.now() })); else await ref.delete();
-    return; // tampilan ikut terbarui lewat onSnapshot
+    return;
   }
-  if (exp.status === 'shared') {
-    await gasCall('saveEdit', { key, data });
-  }
+  if (exp.status === 'shared') await gasCall('saveEdit', { key, data });
   const isDay = key.startsWith('day_');
   const bucket = isDay ? state.edits.days : state.edits.items;
   const k = isDay ? key.slice(4) : key;
   if (data) bucket[k] = data; else delete bucket[k];
   saveState(); renderAll();
 }
-
 async function saveEdit() {
   const msg = t => { $('edit-msg').textContent = t; };
   const btn = $('edit-save');
@@ -2133,9 +2052,7 @@ async function saveEdit() {
   if (!title) { msg('Nama tempat / kegiatan wajib diisi.'); return; }
   const parsed = parseLinksText(val('ef-links'));
   if (parsed.error) { msg(parsed.error); return; }
-  const next = { time: val('ef-time').trim(), category: val('ef-cat'), title, driveTime: val('ef-dtime').trim(),
-    activityTime: val('ef-atime').trim(), note: val('ef-note').trim(), warning: val('ef-warning').trim(), links: parsed.links };
-
+  const next = { time: val('ef-time').trim(), category: val('ef-cat'), title, driveTime: val('ef-dtime').trim(), activityTime: val('ef-atime').trim(), note: val('ef-note').trim(), warning: val('ef-warning').trim(), links: parsed.links };
   if (String(editCtx.id).startsWith('custom-')) {
     const i = state.customItems.findIndex(x => x.id === editCtx.id); if (i < 0) return;
     const [clean] = sanitizeCustom([Object.assign({}, state.customItems[i], next, { mapQuery: '' })]);
@@ -2144,38 +2061,27 @@ async function saveEdit() {
     return;
   }
   const base = findBaseItem(editCtx.id); if (!base) return;
-  const baseVals = { time: base.time, category: base.category, title: base.title, driveTime: base.driveTime, activityTime: base.activityTime,
-    note: base.note, warning: base.warning, links: effectiveLinks(base) };
+  const baseVals = { time: base.time, category: base.category, title: base.title, driveTime: base.driveTime, activityTime: base.activityTime, note: base.note, warning: base.warning, links: effectiveLinks(base) };
   const diff = {};
   Object.keys(next).forEach(k => { if (JSON.stringify(next[k]) !== JSON.stringify(baseVals[k] || (k === 'links' ? [] : ''))) diff[k] = next[k]; });
   await commitEdit(editCtx.id, sanitizeEdit(diff), btn, msg);
 }
-
 async function commitEdit(key, data, btn, msg) {
   if (exp.status === 'connecting') { msg('Masih menyambung ke data bersama, coba sebentar lagi.'); return; }
   btn.disabled = true;
-  try {
-    await persistEdit(key, data);
-    closeEdit(); showToast(data ? 'Perubahan disimpan' : 'Tidak ada perubahan dari versi asli');
-  } catch (err) {
-    msg(err && err.code === 'invalid_argument'
-      ? 'Tidak bisa menyimpan: akunmu perlu akses Contributor atau Editor pada halaman ini.'
-      : 'Gagal menyimpan: ' + ((err && err.message) || 'silakan coba lagi.'));
-  } finally { btn.disabled = false; }
+  try { await persistEdit(key, data); closeEdit(); showToast(data ? 'Perubahan disimpan' : 'Tidak ada perubahan dari versi asli'); }
+  catch (err) { msg(err && err.code === 'invalid_argument' ? 'Tidak bisa menyimpan: akunmu perlu akses Contributor atau Editor pada halaman ini.' : 'Gagal menyimpan: ' + ((err && err.message) || 'silakan coba lagi.')); }
+  finally { btn.disabled = false; }
 }
-
 async function resetEdit() {
   const key = editCtx.kind === 'day' ? 'day_' + editCtx.id : editCtx.id;
   await commitEdit(key, null, $('edit-save'), t => { $('edit-msg').textContent = t; });
 }
-
-// Dipakai saat impor cadangan: kirim semua perubahan ke data bersama bila tersambung.
 function pushAllEdits() {
   if (!exp.db) return;
   Object.entries(state.edits.items).forEach(([id, e]) => exp.db.doc('edits/' + id).set(Object.assign({}, e, { updatedAt: Date.now() })).catch(() => {}));
   Object.entries(state.edits.days).forEach(([id, e]) => exp.db.doc('edits/day_' + id).set(Object.assign({}, e, { updatedAt: Date.now() })).catch(() => {}));
 }
-
 function listenEdits(db) {
   db.collection('edits').onSnapshot(snap => {
     const store = { items: {}, days: {} };
@@ -2184,9 +2090,8 @@ function listenEdits(db) {
       if (d.id.startsWith('day_')) { const id = d.id.slice(4); const e = sanitizeDayEdit(d.data()); if (e && DAY_IDS.includes(id)) store.days[id] = e; }
       else { const e = sanitizeEdit(d.data()); if (e && BASE_IDS.has(d.id)) store.items[d.id] = e; }
     });
-    state.edits = store;
-    renderAll();
-  }, () => { /* tetap pakai data lokal */ });
+    state.edits = store; renderAll();
+  }, () => {});
 }
 </script>
 </body>
