@@ -1,0 +1,18 @@
+Tolong pindahkan artifact road trip saya ke akun ini. Semua berkas ada di folder kerja (index.html, data/, receipts/). Kerjakan berurutan dan lapor tiap langkah.
+
+1. Baca panduan artifact dan describe_capabilities dulu, sebelum membuat apa pun.
+2. Buat artifact BARU dari index.html, tanpa mengubah isinya. Judul: "Road Trip Akhir Tahun: Bintaro → Malang/Batu → Yogyakarta". Deklarasikan kemampuan ini (halaman sudah memakainya):
+   - assets: upload (unggah foto bon, level interact)
+   - db: koleksi bebas (halaman memakai koleksi "expenses", "payments", dan "edits", serta dokumen "config/sheet")
+   - mcp: server "Google Sheets", tools "append_values", "get_values", "update_values"
+   - sample: images (scan bon dengan AI)
+   Pakai publish_files dari index.html di disk. Jangan menulis ulang HTML lewat chat.
+3. Isi data awal ke database artifact baru dari data/expenses.json:
+   a. Untuk tiap dokumen, unggah foto bon yang sesuai dari receipts/ (nama berkas bon-<id dokumen>.jpg) sebagai asset.
+   b. Tulis dokumen ke koleksi "expenses" dengan id yang sama dan semua isi yang sama, KECUALI field receiptId diganti dengan id asset baru.
+   c. Tulis data/payments.json ke koleksi "payments" dengan id dan isi yang sama (transfer manual antar orang, tanpa foto).
+   d. Tulis data/config-sheet.json ke dokumen config/sheet.
+   e. data/edits.json hanya berisi satu edit usang untuk kartu yang sudah dihapus, jadi JANGAN diimpor.
+4. Verifikasi: baca ulang koleksi expenses (harus 6 dokumen, receiptId menunjuk asset baru) dan koleksi payments (harus 1 dokumen) lalu beri tahu saya URL artifact.
+5. Jangan mengubah sharing dan jangan menghapus apa pun. Saya yang akan mengundang teman-teman sebagai Contributor dari antarmuka claude.ai.
+6. Ingatkan saya: sambungkan konektor Google Sheets di akun ini dengan akun Google yang punya hak edit ke spreadsheet itu (id ada di data/config-sheet.json).

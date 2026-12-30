@@ -1,0 +1,751 @@
+{
+ "7f4ln59som19skk6leye": {
+  "amount": 565850,
+  "category": "Lainnya",
+  "createdAt": 1798531536614,
+  "day": "30-des",
+  "desc": "Hari Hari Pasar Swalayan - CBD Bintaro",
+  "fees": {
+   "discount": 63655,
+   "service": 0,
+   "tax": 0
+  },
+  "items": [
+   {
+    "n": "KUSUKA SKG 160G BBQ",
+    "p": 14750,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "FRENCH FRIES 130 KTG",
+    "p": 16000,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "KRICE 47.4G SEAWEED",
+    "p": 11900,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "BETTER 240 FUN BITES",
+    "p": 26650,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "KRICE 43.2G CHEESE",
+    "p": 11900,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "KUSUKA 160G TRUFFLE",
+    "p": 14750,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "KIKO SAUS BULGOGI300",
+    "p": 48480,
+    "q": 2,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {
+     "Adi": 1,
+     "Alwan": 1,
+     "Bona": 1,
+     "Grivia": 1,
+     "Niken": 1,
+     "Windy": 1
+    }
+   },
+   {
+    "n": "DK KC SUKRO 60G ORI",
+    "p": 15750,
+    "q": 3,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {
+     "Adi": 1,
+     "Alwan": 1,
+     "Bona": 1,
+     "Grivia": 1,
+     "Niken": 1,
+     "Windy": 1
+    }
+   },
+   {
+    "n": "IND S.EX PDS 135ML",
+    "p": 7355,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "TARO NET 62G SEAWEED",
+    "p": 8110,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "ROMA SG 108 SUSUCKLT",
+    "p": 9650,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "KOPIKO ZAK 105G",
+    "p": 9340,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "KWP SS WJN200",
+    "p": 37825,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "DK KC SUKRO 60G ORI",
+    "p": 5250,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "HAPPYDEN COOL WH70G",
+    "p": 12105,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "MONTISS FACIAL",
+    "p": 17170,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "ULTRA MILK 250ML STR",
+    "p": 14000,
+    "q": 2,
+    "w": [
+     "Niken"
+    ],
+    "x": {
+     "Niken": 1
+    }
+   },
+   {
+    "n": "KPLAPI KP GL MNTP 8S",
+    "p": 12910,
+    "q": 1,
+    "w": [
+     "Windy"
+    ],
+    "x": {}
+   },
+   {
+    "n": "BENG2 MAXX 32G",
+    "p": 25950,
+    "q": 5,
+    "w": [
+     "Windy"
+    ],
+    "x": {
+     "Windy": 1
+    }
+   },
+   {
+    "n": "KEWPIE MAYO ORG 70G",
+    "p": 10510,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "KOPIKO C STICK 7G",
+    "p": 3400,
+    "q": 2,
+    "w": [
+     "Niken"
+    ],
+    "x": {
+     "Niken": 1
+    }
+   },
+   {
+    "n": "MLKTA MILK LLPOP ASS",
+    "p": 11110,
+    "q": 1,
+    "w": [
+     "Niken"
+    ],
+    "x": {}
+   },
+   {
+    "n": "CHUPACHUP 15G MELODY",
+    "p": 9780,
+    "q": 3,
+    "w": [
+     "Niken"
+    ],
+    "x": {
+     "Niken": 1
+    }
+   },
+   {
+    "n": "ABC KP KLEPON 5X25G",
+    "p": 12010,
+    "q": 1,
+    "w": [
+     "Windy"
+    ],
+    "x": {}
+   },
+   {
+    "n": "GRM DOLPHIN KCL 250G",
+    "p": 5535,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "REF MOP MED 602",
+    "p": 28140,
+    "q": 1,
+    "w": [
+     "Grivia"
+    ],
+    "x": {}
+   },
+   {
+    "n": "BAYGON AER 400 CTR F",
+    "p": 27800,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "LAURIER SLIMG30 NW14",
+    "p": 71900,
+    "q": 2,
+    "w": [
+     "Niken"
+    ],
+    "x": {
+     "Niken": 1
+    }
+   },
+   {
+    "n": "SIKAT BAJU 7014",
+    "p": 15100,
+    "q": 1,
+    "w": [
+     "Grivia"
+    ],
+    "x": {}
+   },
+   {
+    "n": "VINDA DLX S-150PLY",
+    "p": 4925,
+    "q": 1,
+    "w": [
+     "Windy"
+    ],
+    "x": {}
+   },
+   {
+    "n": "PEPSODENT TRAVEL KIT",
+    "p": 18480,
+    "q": 1,
+    "w": [
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "VSP H.SANITIZER 100",
+    "p": 21100,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "SOS HW PUMP 400 STR",
+    "p": 21180,
+    "q": 1,
+    "w": [
+     "Grivia"
+    ],
+    "x": {}
+   },
+   {
+    "n": "REJOICE SHP 10X12 RS",
+    "p": 11700,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia"
+    ],
+    "x": {}
+   },
+   {
+    "n": "OWL K.POT 365",
+    "p": 11460,
+    "q": 1,
+    "w": [
+     "Niken"
+    ],
+    "x": {}
+   },
+   {
+    "n": "MITU 45S 1+1 A.S",
+    "p": 16530,
+    "q": 1,
+    "w": [
+     "Grivia"
+    ],
+    "x": {}
+   },
+   {
+    "n": "KESET ANYAMAN",
+    "p": 9000,
+    "q": 1,
+    "w": [
+     "Grivia"
+    ],
+    "x": {}
+   }
+  ],
+  "payer": "Niken",
+  "receiptId": "8f38ac57e63759ec69f16b523060e0aa",
+  "settled": {
+   "Adi": false,
+   "Alwan": false,
+   "Bona": false,
+   "Grivia": true,
+   "Windy": false
+  },
+  "shares": {
+   "Adi": 49728,
+   "Alwan": 49727,
+   "Bona": 66339,
+   "Grivia": 135840,
+   "Niken": 164335,
+   "Windy": 99881
+  },
+  "split": [],
+  "synced": true
+ },
+ "dajw2hmomrp0owtba4zh": {
+  "amount": 3180943,
+  "category": "Lainnya",
+  "createdAt": 1798598591165,
+  "day": "31-des",
+  "desc": "Airbnb",
+  "fees": {
+   "discount": 0,
+   "service": 0,
+   "tax": 0
+  },
+  "items": [
+   {
+    "n": "Nayyara Villa 2 Nights",
+    "p": 2750000,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   },
+   {
+    "n": "Airbnb service fee",
+    "p": 430943,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   }
+  ],
+  "payer": "Grivia",
+  "receiptId": "4871a419e59dec2adbff610cddc0b5a1",
+  "settled": {
+   "Niken": true
+  },
+  "shares": {
+   "Adi": 530157,
+   "Alwan": 530157,
+   "Bona": 530157,
+   "Grivia": 530157,
+   "Niken": 530158,
+   "Windy": 530157
+  },
+  "split": [],
+  "synced": true
+ },
+ "k6ijkxqrjgfs9xp4pioi": {
+  "amount": 68250,
+  "category": "Lainnya",
+  "createdAt": 1798531167239,
+  "day": "30-des",
+  "desc": "HARI HARI Pasar Swalayan",
+  "fees": {
+   "discount": 29245,
+   "service": 0,
+   "tax": 0
+  },
+  "items": [
+   {
+    "n": "AS JAS HUJAN PREMIUM",
+    "p": 54600,
+    "q": 6,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {
+     "Adi": 1,
+     "Alwan": 1,
+     "Bona": 1,
+     "Grivia": 1,
+     "Niken": 1,
+     "Windy": 1
+    }
+   },
+   {
+    "n": "VIVA EYEBROW C.BROWN",
+    "p": 42895,
+    "q": 1,
+    "w": [
+     "Niken"
+    ],
+    "x": {}
+   }
+  ],
+  "payer": "Niken",
+  "receiptId": "a7a894ca2cf698b186bd069fdf2fb8c9",
+  "settled": {
+   "Adi": false,
+   "Alwan": false,
+   "Bona": false,
+   "Grivia": true,
+   "Windy": false
+  },
+  "shares": {
+   "Adi": 6370,
+   "Alwan": 6370,
+   "Bona": 6370,
+   "Grivia": 6371,
+   "Niken": 36399,
+   "Windy": 6370
+  },
+  "split": [],
+  "synced": true
+ },
+ "kxj1zpas10k7wkk6rpis": {
+  "amount": 3050000,
+  "category": "Lainnya",
+  "createdAt": 1798599341616,
+  "day": "2-jan",
+  "desc": "Airbnb",
+  "fees": {
+   "discount": 0,
+   "service": 0,
+   "tax": 0
+  },
+  "items": [
+   {
+    "n": "Entire home/apt in Depok (2 nights, Rp 1.525.000 x 2)",
+    "p": 3050000,
+    "q": 2,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {
+     "Adi": 1,
+     "Alwan": 1,
+     "Bona": 1,
+     "Grivia": 1,
+     "Niken": 1,
+     "Windy": 1
+    }
+   }
+  ],
+  "payer": "Niken",
+  "receiptId": "8269b46d31139af7a1ac774cb58531dc",
+  "settled": {
+   "Grivia": true
+  },
+  "shares": {
+   "Adi": 508333,
+   "Alwan": 508333,
+   "Bona": 508333,
+   "Grivia": 508334,
+   "Niken": 508334,
+   "Windy": 508333
+  },
+  "split": [],
+  "synced": true
+ },
+ "pjmecncuzx2r90xpbux9": {
+  "amount": 24000,
+  "category": "Lainnya",
+  "createdAt": 1798546119699,
+  "day": "30-des",
+  "desc": "FAST NITROGEN BP BINTARO",
+  "fees": {
+   "discount": 0,
+   "service": 0,
+   "tax": 0
+  },
+  "items": [
+   {
+    "n": "Pembayaran QRIS",
+    "p": 24000,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   }
+  ],
+  "payer": "Niken",
+  "receiptId": "c2fbb9f733ec1eaf86a353de50fd9d14",
+  "settled": {
+   "Adi": false,
+   "Grivia": false
+  },
+  "shares": {
+   "Adi": 4000,
+   "Alwan": 4000,
+   "Bona": 4000,
+   "Grivia": 4000,
+   "Niken": 4000,
+   "Windy": 4000
+  },
+  "split": [],
+  "synced": true
+ },
+ "z87s253xpqftzhgdl6y1": {
+  "amount": 549581,
+  "category": "Bensin",
+  "createdAt": 1798545384337,
+  "day": "30-des",
+  "desc": "BP AKR Bintaro Emerald Station",
+  "fees": {
+   "discount": 0,
+   "service": 0,
+   "tax": 0
+  },
+  "items": [
+   {
+    "n": "34× BP92",
+    "p": 549581,
+    "q": 1,
+    "w": [
+     "Niken",
+     "Grivia",
+     "Adi",
+     "Windy",
+     "Alwan",
+     "Bona"
+    ],
+    "x": {}
+   }
+  ],
+  "payer": "Niken",
+  "receiptId": "5d0ab589721f6734d01cf8bf1c00059b",
+  "settled": {
+   "Adi": false,
+   "Grivia": false
+  },
+  "shares": {
+   "Adi": 91597,
+   "Alwan": 91597,
+   "Bona": 91596,
+   "Grivia": 91597,
+   "Niken": 91597,
+   "Windy": 91597
+  },
+  "split": [],
+  "synced": true
+ }
+}
