@@ -9,7 +9,8 @@ export default async function handler(req, res) {
   }
 
   try {
-    const { imageBase64, mimeType } = req.body || {};
+    const body = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
+    const { imageBase64, mimeType } = body;
     if (!imageBase64) {
       return res.status(400).json({ error: 'Gambar bon tidak ditemukan' });
     }
@@ -25,7 +26,7 @@ Aturan:
 - Jika foto bukan struk atau tidak terbaca, balas {"merchant":"","items":[],"tax":0,"service":0,"discount":0,"total":0}.`;
 
     const response = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`,
+      `[https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=$](https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=$){apiKey}`,
       {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -58,7 +59,10 @@ Aturan:
       });
     }
 
-    const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '{}';
+    const rawText = (data?.candidates?.[0]?.content?.parts?.[0]?.text || '{}')
+      .replace(/^```json\s*/i, '')
+      .replace(/```$/i, '')
+      .trim();
     const parsed = JSON.parse(rawText);
     return res.status(200).json(parsed);
   } catch (err) {
