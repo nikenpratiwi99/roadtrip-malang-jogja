@@ -1843,7 +1843,7 @@ async function saveScan() {
 
   scan.busy = true; renderScanSummary();
   try {
-    let receiptId = '';
+    let receiptId = scan.editId ? scan.existingReceiptId : '';
 if (scan.blob && exp.assets) {
   const up = await exp.assets.upload(scan.blob);
   receiptId = up && up.id ? String(up.id) : '';
