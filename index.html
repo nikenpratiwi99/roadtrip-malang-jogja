@@ -932,7 +932,7 @@ const splitLabel = e => e.shares
   : (e.split && e.split.length && e.split.length < PEOPLE.length ? e.split.join(', ') : 'Semua');
 const receiptUrl = e => {
   if (!e.receiptId) return '';
-  if (/^https?:\/\//.test(e.receiptId)) return e.receiptId;
+  if (/^https:\/\//.test(e.receiptId)) return e.receiptId;
   return '/_blob/' + encodeURIComponent(e.receiptId);
 };
 
@@ -1843,23 +1843,24 @@ async function saveScan() {
 
   scan.busy = true; renderScanSummary();
   try {
-    let receiptId = scan.editId ? (scan.existingReceiptId || '') : '';
-    if (scan.blob) {
-      if (exp.assets) {
-        const up = await exp.assets.upload(scan.blob);
-        receiptId = up && up.id ? String(up.id) : receiptId;
-      } else if (exp.status === 'shared' && typeof GAS_URL === 'string') {
-        const base64 = await new Promise((resolve, reject) => {
-          const fr = new FileReader();
-          fr.onload = () => resolve(String(fr.result).split(',')[1] || '');
-          fr.onerror = reject;
-          fr.readAsDataURL(scan.blob);
-        });
-        const upGas = await gasCall('uploadReceipt', {
-          base64,
-          mimeType: scan.blob.type || 'image/jpeg',
-          filename: 'bon-' + scan.day + '-' + Date.now() + '.jpg',
-        });
+    let receiptId = '';
+if (scan.blob && exp.assets) {
+  const up = await exp.assets.upload(scan.blob);
+  receiptId = up && up.id ? String(up.id) : '';
+} else if (scan.blob && exp.status === 'shared' && typeof GAS_URL === 'string') {
+  const b64 = await new Promise((resolve, reject) => {
+    const fr = new FileReader();
+    fr.onload = () => resolve(String(fr.result).split(',')[1] || '');
+    fr.onerror = reject;
+    fr.readAsDataURL(scan.blob);
+  });
+  const up = await gasCall('uploadReceipt', {
+    base64: b64,
+    mimeType: scan.blob.type || 'image/jpeg',
+    filename: `bon-${scan.day}-${Date.now()}.jpg`,
+  });
+  receiptId = up.url || '';
+}
         if (upGas && upGas.url) receiptId = upGas.url;
       }
     }
