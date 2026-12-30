@@ -26,7 +26,7 @@ Aturan:
 - Jika foto bukan struk atau tidak terbaca, balas {"merchant":"","items":[],"tax":0,"service":0,"discount":0,"total":0}.`;
 
     const response = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`,
+      `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`,
       {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
