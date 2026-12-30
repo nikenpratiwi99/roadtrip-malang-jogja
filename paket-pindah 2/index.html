@@ -917,7 +917,7 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
 // kirim ke Google Sheets lewat connector `mcp` ("Google Sheets").
 // Tanpa capability tsb (mis. dibuka lokal) otomatis memakai mode lokal (localStorage).
 // =========================================
-const GAS_URL = 'https://script.google.com/macros/s/AKfycbxIiCiYDIr9RbJRn56TRjGLw4pqXWrl3AJwThqU368UEq4-10xoPpiUEAgjlZu0iYfEyw/exec';
+const GAS_URL = 'https://script.google.com/macros/s/AKfycbzahTqlCDawRUz06b_VNdCyXnmghvYP88KyqNtzrER_28dgWI8qiwUo77YXcs6q5LgXow/exec';
 async function gasCall(action, payload) {
   const res = await fetch(GAS_URL, {
     method: 'POST',
